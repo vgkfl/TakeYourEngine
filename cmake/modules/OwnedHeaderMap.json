@@ -927,6 +927,13 @@
     "include": "ModuleSdk/include/Support/tye/common/JsonInput.hpp"
   },
   {
+    "canonical": "engine/sdk/ModuleSdk/include/Support/tye/common/NumberParsing.hpp",
+    "owner": "ModuleSdk",
+    "category": "Support",
+    "old": "tye/common/NumberParsing.hpp",
+    "include": "ModuleSdk/include/Support/tye/common/NumberParsing.hpp"
+  },
+  {
     "canonical": "engine/sdk/ModuleSdk/include/Support/tye/common/JsonValue.hpp",
     "owner": "ModuleSdk",
     "category": "Support",
