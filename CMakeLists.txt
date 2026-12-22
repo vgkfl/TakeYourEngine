@@ -95,6 +95,27 @@ set(CMAKE_C_STANDARD_REQUIRED ON)
 set(CMAKE_C_EXTENSIONS OFF)
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
+# Xcode 16's Apple libc++ ships the C++20 stop-token and jthread
+# implementation as an experimental library.  Probe the actual standard
+# library instead of keying this on an Xcode version: newer toolchains expose
+# the standard types normally, while older Apple runners need the opt-in at
+# both compile and link time.
+include(CheckCXXSourceCompiles)
+check_cxx_source_compiles("#include <stop_token>
+#include <thread>
+int main() {
+    std::jthread worker([](std::stop_token stop) {
+        return stop.stop_requested() ? 0 : 0;
+    });
+    worker.request_stop();
+    return 0;
+}" TYE_HAVE_STD_JTHREAD)
+if(APPLE AND CMAKE_CXX_COMPILER_ID STREQUAL "AppleClang" AND NOT TYE_HAVE_STD_JTHREAD)
+    message(STATUS "Apple libc++ has no default std::jthread; enabling -fexperimental-library")
+    add_compile_options("$<$<COMPILE_LANGUAGE:CXX>:-fexperimental-library>")
+    add_link_options("$<$<LINK_LANGUAGE:CXX>:-fexperimental-library>")
+endif()
+
 tye_validate_runtime_module_tree(
     "${CMAKE_CURRENT_SOURCE_DIR}/modules/core" core)
 tye_validate_runtime_module_tree(
