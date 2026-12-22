@@ -8,6 +8,7 @@
 #include <cstdint>
 #include <cstring>
 #include <limits>
+#include <ModuleSdk/include/Support/tye/common/NumberParsing.hpp>
 #include <span>
 #include <string_view>
 #include <type_traits>
@@ -291,9 +292,7 @@ inline bool EditFieldText(std::span<std::byte> component, const Field& field,
         std::memcpy(target,&value,sizeof(value));
     } else if (field.Kind == FieldKind::Float32) {
         float value = 0;
-        const auto result = std::from_chars(text.data(), text.data() + text.size(), value);
-        if (result.ec != std::errc{} || result.ptr != text.data() + text.size() ||
-            !std::isfinite(value)) return false;
+        if (!tye::common::ParseFloating(text, value)) return false;
         std::memcpy(target, &value, sizeof(value));
     } else if (field.Kind == FieldKind::Float3) {
         float values[3]{};
@@ -306,10 +305,7 @@ inline bool EditFieldText(std::span<std::byte> component, const Field& field,
             while (!scalar.empty() && (scalar.back() == ' ' || scalar.back() == '\t'))
                 scalar.remove_suffix(1);
             if (scalar.empty()) return false;
-            const auto result = std::from_chars(scalar.data(), scalar.data() + scalar.size(), values[i]);
-            if (result.ec != std::errc{} ||
-                result.ptr != scalar.data() + scalar.size() || !std::isfinite(values[i]))
-                return false;
+            if (!tye::common::ParseFloating(scalar, values[i])) return false;
             if (i < 2) text.remove_prefix(separator + 1);
         }
         std::memcpy(target, values, sizeof(values));

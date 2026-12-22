@@ -2,10 +2,12 @@
 #define TYE_EDITOR_VALUE_HPP
 
 #include <Editor/include/Interface/tye/editor/EditorControlApi.hpp>
+#include <ModuleSdk/include/Support/tye/common/NumberParsing.hpp>
 
 #include <charconv>
 #include <cmath>
 #include <string_view>
+#include <type_traits>
 
 namespace tye::editor {
 
@@ -31,9 +33,14 @@ inline bool ParseEditorValue(WidgetKind kind, std::string_view text,
     EditorValue candidate{};
     const auto number = [](std::string_view input, auto& value) {
         if (input.empty()) return false;
-        const auto result = std::from_chars(input.data(),
-            input.data() + input.size(), value);
-        return result.ec == std::errc{} && result.ptr == input.data() + input.size();
+        using Value = std::remove_cvref_t<decltype(value)>;
+        if constexpr (std::is_floating_point_v<Value>)
+            return tye::common::ParseFloating(input, value);
+        else {
+            const auto result = std::from_chars(input.data(),
+                input.data() + input.size(), value);
+            return result.ec == std::errc{} && result.ptr == input.data() + input.size();
+        }
     };
     switch (kind) {
     case FloatField:
@@ -93,8 +100,8 @@ inline bool ValidWidgetVisual(WidgetKind kind, WidgetVisual visual, std::string_
         const auto comma=text.find(',');auto part=text.substr(0,comma);
         while(!part.empty()&&part.front()==' ')part.remove_prefix(1);
         while(!part.empty()&&part.back()==' ')part.remove_suffix(1);
-        float v=0;const auto parsed=std::from_chars(part.data(),part.data()+part.size(),v);
-        if(part.empty() || parsed.ec!=std::errc{} || parsed.ptr!=part.data()+part.size() || !std::isfinite(v))return false;
+        float v=0;
+        if(part.empty() || !tye::common::ParseFloating(part, v))return false;
         if(i+1<count){if(comma==text.npos)return false;text.remove_prefix(comma+1);}
         else if(comma!=text.npos)return false;
     }

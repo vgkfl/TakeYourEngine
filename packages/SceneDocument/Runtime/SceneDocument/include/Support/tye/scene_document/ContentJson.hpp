@@ -1,6 +1,7 @@
 #pragma once
 
 #include <SceneDocument/include/Support/tye/scene_document/ContentDocument.hpp>
+#include <ModuleSdk/include/Support/tye/common/NumberParsing.hpp>
 #include <ModuleSdk/include/Support/tye/common/JsonValue.hpp>
 #include <ProjectManager/include/Support/tye/project/AssetMetadata.hpp>
 #include <charconv>
@@ -46,8 +47,7 @@ template<class T> inline bool ReadInteger(const Json* input, T& output) noexcept
 inline bool ReadFloat(const Json* input, float& output) noexcept {
     const auto* number = input ? input->AsJsonNumber() : nullptr;
     if (!number) return false;
-    const auto result = std::from_chars(number->Text.data(), number->Text.data() + number->Text.size(), output);
-    return result.ec == std::errc{} && result.ptr == number->Text.data() + number->Text.size() && std::isfinite(output);
+    return tye::common::ParseFloating(number->Text, output);
 }
 inline Json Number(std::uint32_t value) { return Json(Json::Number{static_cast<double>(value), std::to_string(value)}); }
 inline Json Real(float value) {
