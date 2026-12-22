@@ -1,9 +1,9 @@
 #pragma once
 
 #include <ModuleSdk/include/Support/tye/common/JsonInput.hpp>
+#include <ModuleSdk/include/Support/tye/common/NumberParsing.hpp>
 #include <ModuleSdk/include/Support/tye/common/JsonString.hpp>
 #include <cctype>
-#include <charconv>
 #include <cmath>
 #include <cstdlib>
 #include <filesystem>
@@ -220,8 +220,8 @@ private:
         }
         try {
             double number=0;
-            const auto parsed=std::from_chars(_source.data()+begin,_source.data()+_position,number);
-            if (parsed.ec!=std::errc{} || parsed.ptr!=_source.data()+_position || !std::isfinite(number))
+            if (!tye::common::ParseFloating(
+                    _source.substr(begin, _position - begin), number))
                 return Fail(error, "Invalid JSON number.");
             output = Json(Json::Number{number,
                 std::string(_source.substr(begin, _position - begin))});
