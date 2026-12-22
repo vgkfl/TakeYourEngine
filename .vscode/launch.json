@@ -1,0 +1,24 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run TYE default start method",
+            "type": "node-terminal",
+            "request": "launch",
+            "command": "\"${workspaceFolder}/.build/desktop/bin/tye_host\" --epochs 3",
+            "cwd": "${workspaceFolder}/.build/desktop/bin",
+            "preLaunchTask": "CMake: build Bootstrapper validation",
+            "windows": {
+                "command": "\"${workspaceFolder}\\.build\\desktop\\bin\\tye_host.exe\" --epochs 3"
+            }
+        },
+        {
+            "name": "Run TYE dynamic start method (macOS)",
+            "type": "node-terminal",
+            "request": "launch",
+            "command": "\"${workspaceFolder}/.build/desktop/bin/tye_host\" --start-method \"${workspaceFolder}/.build/desktop/bin/start_methods/tye_verification_start_method.dylib\"",
+            "cwd": "${workspaceFolder}/.build/desktop/bin",
+            "preLaunchTask": "CMake: build Bootstrapper validation"
+        }
+    ]
+}

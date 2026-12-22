@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 10,
+  "id": "tye.render",
+  "name": "Render",
+  "version": "1.0.0",
+  "kind": "core",
+  "generationPolicy": "multi_generation",
+  "binary": "tye_render.dylib",
+  "abi": {"id": "tye.runtime.module", "version": 15},
+  "dependencies": [],
+  "hostServices": [],
+  "tags": ["render"]
+}

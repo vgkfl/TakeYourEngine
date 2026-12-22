@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "scripts": [
+    {
+      "header": "ReferenceScripts.hpp",
+      "cppType": "script_reference_test::DamageScript",
+      "dataType": "script_reference_test::DamageScript::Fields",
+      "stableName": "test.reference.damage",
+      "displayName": "DamageScript",
+      "version": 1,
+      "readonly": ["Hits", "TargetAlive"]
+    },
+    {
+      "header": "ReferenceScripts.hpp",
+      "cppType": "script_reference_test::HealthScript",
+      "dataType": "script_reference_test::HealthScript::Fields",
+      "stableName": "test.reference.health",
+      "displayName": "HealthScript",
+      "version": 1,
+      "readonly": ["Output", "Config.Mode"],
+      "transient": ["Output"]
+    }
+  ]
+}

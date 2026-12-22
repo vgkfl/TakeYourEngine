@@ -1,0 +1,38 @@
+#pragma once
+#include <cstdint>
+#include <array>
+#include <string_view>
+#include <optional>
+
+#include <RenderPipeline/include/Support/tye/render_pipeline/Pipeline.hpp>
+@TYE_PASS_INCLUDES@
+namespace workspace::default_pipeline {
+static inline const tye::render_pipeline::PassCatalog& Types() {
+    static const tye::render_pipeline::PassCatalog types{
+@TYE_PASS_TYPES@    };
+    return types;
+}
+inline constexpr std::string_view Revision = "@TYE_RENDER_BUILD_REVISION@";
+struct SourceAsset {
+    std::string_view Name, Bytes;
+    bool Package=false;
+};
+struct PipelineAsset {
+    std::string_view Name;
+    std::uint64_t High, Low;
+};
+inline constexpr std::array Sources{
+@TYE_RENDER_SOURCE_ROWS@};
+inline constexpr std::array Pipelines{
+@TYE_RENDER_PIPELINE_ROWS@};
+
+inline bool PackageSource(std::string_view name) noexcept {
+    for (const auto& source : Sources) if (source.Name==name) return source.Package;
+    return false;
+}
+inline std::optional<std::string_view> Resource(std::string_view name) noexcept {
+    for (const auto& source : Sources)
+        if (name == source.Name) return source.Bytes;
+    return std::nullopt;
+}
+}

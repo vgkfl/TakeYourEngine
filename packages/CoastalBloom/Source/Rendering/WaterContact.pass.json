@@ -1,0 +1,1 @@
+{"schemaVersion":1,"type":"Coastal.WaterContact","operation":"Upload","trigger":"manual","buffers":[{"write":"WaterSegments"}],"enabled":true}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion":1,
+  "resources":{"Window":"Window.rendertexture.json","Depth":"Depth.rendertexture.json",
+    "Scene":"Hdr.rendertexture.json","BloomHalf":"HdrHalf.rendertexture.json",
+    "BloomQuarter":"HdrQuarter.rendertexture.json","BloomCombined":"HdrHalf.rendertexture.json",
+    "LuminanceSamples":"ExposureSamples.gpubuffer.json"},
+  "passes":[
+    {"id":"Clear","operation":"Clear","color":"Scene","depth":"Depth"},
+    {"id":"Sky","operation":"Sky","color":"Scene@Clear","depth":"Depth@Clear"},
+    {"id":"Opaque","operation":"Forward","color":"Scene@Sky","depth":"Depth@Sky"},
+    {"id":"BloomExtract","operation":"Fullscreen","source":"Scene@Opaque","color":"BloomHalf","materials":["BloomExtract.fullscreen.json"]},
+    {"id":"BloomDown","operation":"Fullscreen","source":"BloomHalf@BloomExtract","color":"BloomQuarter","materials":["BloomDown.fullscreen.json"]},
+    {"id":"BloomUp","instance":"BloomUp.pass.json"},
+    {"id":"Meter","instance":"CoastalMeter.pass.json"},
+    {"id":"Composite","operation":"FullscreenGraph","inputs":["Scene@Opaque","BloomCombined@BloomUp"],"buffers":["LuminanceSamples@Meter"],"color":"Window","materials":["CoastalComposite.fullscreen.json"]},
+    {"id":"Present","operation":"Output","color":"Window@Composite"}
+  ]
+}

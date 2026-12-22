@@ -1,0 +1,1 @@
+{"schemaVersion":2,"id":"tye.package.render_ecs","version":"1.0.0","requiredModules":[{"id":"tye.render","version":"1.0.0","scope":"static"}],"requiredPackages":[{"id":"tye.adapter.component_authoring","version":"1.0.0"},{"id":"tye.package.transform_ecs","version":"1.0.0"}],"sourceRoot":"Source","projectConfiguration":{"name":"ECS render components and snapshot preparation"}}

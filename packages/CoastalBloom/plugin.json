@@ -1,0 +1,1 @@
+{"schemaVersion":2,"id":"sample.coastal_bloom","version":"1.0.0","requiredPackages":[{"id":"tye.package.render_pipeline","version":"1.0.0"}],"requiredModules":[],"sourceRoot":"Source","projectConfiguration":{"name":"Coastal Bloom"}}

@@ -1,0 +1,34 @@
+#pragma once
+
+#include <EcsScript/include/Support/tye/ecs_script/Script.hpp>
+
+namespace @SCRIPT_NAMESPACE@ {
+
+class @SCRIPT_NAME@ final {
+public:
+    // 在这里声明可编辑、可保存的数据；组件显示名是脚本名。
+    struct Fields {
+    };
+    Fields Data{};
+
+    // 首次启用更新前调用一次，适合获取组件句柄。
+    void Start(tye::ecs_script::ScriptContext& context) {
+        (void)context;
+    }
+
+    // 在所属 World 的脚本执行入口中，按配置顺序调用。
+    void Update(tye::ecs_script::ScriptContext& context) {
+        (void)context;
+    }
+
+    // 释放本脚本的运行期持有；退出时不保留 World 借用。
+    void Destroy() {
+    }
+
+private:
+    // 组件句柄和其他可重建缓存放这里，不写入 Fields。
+};
+
+} // namespace @SCRIPT_NAMESPACE@
+
+TYE_ECS_SCRIPT(@SCRIPT_NAMESPACE@::@SCRIPT_NAME@, @SCRIPT_STABLE_NAME@, 1)

@@ -1,0 +1,13 @@
+{
+  "catalogId": "tye.fixture.unsupported",
+  "buildId": "unsupported-build",
+  "types": [
+    {
+      "header": "tests/fixtures/UnsupportedResourceData.hpp",
+      "cppType": "tye::fixture::UnsupportedData",
+      "typeId": "tye.fixture.unsupported_data",
+      "schemaVersion": 1,
+      "transient": []
+    }
+  ]
+}

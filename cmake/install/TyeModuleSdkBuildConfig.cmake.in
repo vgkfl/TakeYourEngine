@@ -1,0 +1,33 @@
+if(NOT TARGET TYE::ModuleSdk)
+    add_library(TYE::ModuleSdk STATIC IMPORTED)
+    set_target_properties(TYE::ModuleSdk PROPERTIES
+        IMPORTED_LOCATION "@TYE_MODULE_SDK_LIBRARY@"
+        INTERFACE_INCLUDE_DIRECTORIES "@TYE_MODULE_SDK_BUILD_INCLUDE_ROOTS@"
+        INTERFACE_COMPILE_FEATURES cxx_std_20)
+endif()
+
+if(NOT TARGET TYE::Math)
+    add_library(TYE::Math INTERFACE IMPORTED)
+    set_target_properties(TYE::Math PROPERTIES
+        INTERFACE_INCLUDE_DIRECTORIES "@TYE_MATH_BUILD_HEADER_ROOT@"
+        INTERFACE_COMPILE_FEATURES cxx_std_20)
+endif()
+
+if(NOT TARGET TYE::ResourceContracts)
+    add_library(TYE::ResourceContracts INTERFACE IMPORTED)
+    set_target_properties(TYE::ResourceContracts PROPERTIES
+        INTERFACE_INCLUDE_DIRECTORIES "@TYE_MODULE_SDK_BUILD_INCLUDE_ROOTS@"
+        INTERFACE_COMPILE_FEATURES cxx_std_20
+        INTERFACE_LINK_LIBRARIES TYE::ModuleSdk)
+endif()
+
+foreach(_tye_contract IN ITEMS Module System World)
+    if(NOT TARGET TYE::${_tye_contract}Contracts)
+        add_library(TYE::${_tye_contract}Contracts INTERFACE IMPORTED)
+        set_target_properties(TYE::${_tye_contract}Contracts PROPERTIES
+            INTERFACE_INCLUDE_DIRECTORIES "@TYE_MODULE_SDK_BUILD_INCLUDE_ROOTS@"
+            INTERFACE_COMPILE_FEATURES cxx_std_20
+            INTERFACE_LINK_LIBRARIES TYE::ModuleSdk)
+    endif()
+endforeach()
+unset(_tye_contract)

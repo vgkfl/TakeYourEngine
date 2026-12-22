@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "components": [
+    {"cppType":"marker_test::Position", "stableName":"test.marker.position", "version":1, "kind":"data", "fields":[{"id":1,"name":"Value","type":"unsigned int"}]},
+    {"cppType":"marker_test::Player", "stableName":"test.marker.player", "version":1, "kind":"tag", "fields":[]},
+    {"cppType":"marker_test::Selected", "stableName":"test.marker.selected", "version":1, "kind":"tag", "fields":[]},
+    {"cppType":"marker_test::Solid", "stableName":"test.marker.solid", "version":1, "kind":"layer", "fields":[]},
+    {"cppType":"marker_test::Hidden", "stableName":"test.marker.hidden", "version":1, "kind":"marker", "fields":[]}
+  ]
+}

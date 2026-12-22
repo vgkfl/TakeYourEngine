@@ -1,0 +1,20 @@
+{
+  "catalogId": "tye.fake.primary_data",
+  "buildId": "fake-primary-data-build-1",
+  "types": [
+    {
+      "header": "tests/fixtures/resource_plugins/FakeFBX/include/Data/tye/fake_fbx/FakeFbxData.hpp",
+      "cppType": "tye::fake_data::Vertex",
+      "typeId": "tye.fake.vertex",
+      "schemaVersion": 1,
+      "transient": []
+    },
+    {
+      "header": "tests/fixtures/resource_plugins/FakeFBX/include/Data/tye/fake_fbx/FakeFbxData.hpp",
+      "cppType": "tye::fake_data::Mesh",
+      "typeId": "tye.fake.mesh",
+      "schemaVersion": 1,
+      "transient": ["UploadState"]
+    }
+  ]
+}

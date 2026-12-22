@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "operation": "NativeCompute",
+  "inputs": [
+    "Scene@Opaque"
+  ],
+  "buffers": [
+    {
+      "write": "LuminanceSamples"
+    }
+  ],
+  "native": {
+    "platform": "macOS",
+    "backend": "Metal",
+    "capability": "coastal.render.exposure",
+    "entry": "coastal.render.exposure.meter"
+  },
+  "type": "Coastal.Meter",
+  "enabled": true
+}

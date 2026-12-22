@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "shader": "CoastWater.deform.metal",
+  "parameters": [
+    0.065,
+    0.92,
+    0.8,
+    1
+  ],
+  "useModelInputs": true,
+  "layout": [
+    {
+      "id": "distortion",
+      "name": "反射扰动"
+    },
+    {
+      "id": "reflection",
+      "name": "反射权重"
+    },
+    {
+      "id": "glints",
+      "name": "高光强度"
+    },
+    {
+      "id": "contact",
+      "name": "水线强度"
+    }
+  ]
+}

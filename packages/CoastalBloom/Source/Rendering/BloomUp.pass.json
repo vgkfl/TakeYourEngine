@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "operation": "FullscreenGraph",
+  "inputs": [
+    "BloomHalf@BloomExtract",
+    "BloomQuarter@BloomDown"
+  ],
+  "color": "BloomCombined",
+  "materials": [
+    "BloomUp.fullscreen.json"
+  ],
+  "type": "Coastal.Bloom",
+  "enabled": true
+}

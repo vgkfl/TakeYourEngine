@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"tye.adapter.assembly","version":1,"tags":["TYE_PACKAGE_ASSEMBLY","TYE_PACKAGE_MODULE","TYE_PACKAGE_HEADERS"],"extensions":[".hpp",".h"],"processor":"Assembly.py"}

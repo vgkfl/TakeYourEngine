@@ -1,0 +1,53 @@
+name: Desktop scene
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  scene:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, windows-2022]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Prepare EnTT and SDL3
+        shell: python
+        run: |
+          import hashlib, pathlib, subprocess, sys, urllib.request, zipfile
+          root = pathlib.Path(".cache/third-party").resolve()
+          entt = root / "entt/3.15.0"
+          entt.mkdir(parents=True)
+          for name in ["single_include/entt/entt.hpp", "LICENSE"]:
+              with urllib.request.urlopen("https://raw.githubusercontent.com/skypjack/entt/v3.15.0/" + name, timeout=60) as r:
+                  data = r.read().replace(b"\r\n", b"\n").replace(b"\n", b"\r\n")
+              (entt / pathlib.Path(name).name).write_bytes(data)
+          windows = sys.platform == "win32"
+          name, digest = (
+              ("SDL3-devel-3.4.16-VC.zip", "1a784cb2a5c64d56fe7a62090fe9d242d9865f235e4ea9678f1a6ba4e693e7de")
+              if windows else
+              ("SDL3-3.4.16.dmg", "675660a9e457239af615f9e41f788612168d1639b9d2eda2957e8dace26687fd"))
+          archive = root / name
+          urllib.request.urlretrieve("https://github.com/libsdl-org/SDL/releases/download/release-3.4.16/" + name, archive)
+          if hashlib.sha256(archive.read_bytes()).hexdigest() != digest:
+              raise SystemExit("Unexpected SDL3 archive")
+          if windows:
+              with zipfile.ZipFile(archive) as package:
+                  package.extractall(root)
+          else:
+              mount = root / "sdl3/3.4.16/sdk"
+              mount.mkdir(parents=True)
+              subprocess.run(["hdiutil", "attach", str(archive), "-readonly", "-nobrowse", "-mountpoint", str(mount)], check=True)
+      - name: Configure macOS
+        if: runner.os == 'macOS'
+        run: cmake -S tests/external/DesktopScene -B .build/scene -DCMAKE_BUILD_TYPE=Release
+      - name: Configure Windows
+        if: runner.os == 'Windows'
+        run: cmake -S tests/external/DesktopScene -B .build/scene -A x64 "-DSDL3_DIR=$PWD/.cache/third-party/SDL3-3.4.16/cmake"
+      - name: Build
+        run: cmake --build .build/scene --config Release --parallel 4
+      - name: Check shared scene and input
+        run: ctest --test-dir .build/scene -C Release -V --no-tests=error

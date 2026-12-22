@@ -1,0 +1,26 @@
+cmake_minimum_required(VERSION 3.20)
+project(TyeInstalledResourceViewCppConsumer LANGUAGES CXX)
+if(NOT IS_ABSOLUTE "${SDK_PREFIX}" OR NOT IS_ABSOLUTE "${OUTPUT_DIRECTORY}")
+    message(FATAL_ERROR "Absolute local SDK_PREFIX and OUTPUT_DIRECTORY are required")
+endif()
+find_package(TyeModuleSdk 13.0.0 EXACT CONFIG REQUIRED
+    PATHS "${SDK_PREFIX}/lib/cmake/TyeModuleSdk" NO_DEFAULT_PATH)
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+add_library(tye_installed_resource_view_cpp SHARED Consumer.cpp)
+if(NOT EXISTS "${DOMAIN_AUTHOR}" OR NOT EXISTS "${DOMAIN_DATA}")
+    message(FATAL_ERROR "Local test-domain author/data inputs are required; no download fallback")
+endif()
+configure_file("${DOMAIN_AUTHOR}" "${CMAKE_CURRENT_BINARY_DIR}/domain/FakeImportAuthor.generated.hpp" COPYONLY)
+configure_file("${DOMAIN_DATA}" "${CMAKE_CURRENT_BINARY_DIR}/domain/FakeFBX/include/Data/tye/fake_fbx/FakeFbxData.hpp" COPYONLY)
+target_include_directories(tye_installed_resource_view_cpp PRIVATE "${CMAKE_CURRENT_BINARY_DIR}/domain")
+target_link_libraries(tye_installed_resource_view_cpp PRIVATE TYE::ModuleSdk)
+set_target_properties(tye_installed_resource_view_cpp PROPERTIES
+    CXX_STANDARD 20 CXX_STANDARD_REQUIRED YES CXX_EXTENSIONS NO
+    CXX_VISIBILITY_PRESET hidden VISIBILITY_INLINES_HIDDEN YES
+    LIBRARY_OUTPUT_DIRECTORY "${OUTPUT_DIRECTORY}")
+if(NOT MSVC)
+    target_compile_options(tye_installed_resource_view_cpp PRIVATE -Wall -Wextra -Wpedantic -Werror)
+endif()
+if(APPLE)
+    target_link_options(tye_installed_resource_view_cpp PRIVATE "-Wl,-exported_symbol,_TYE_LoadModuleBootstrap_v1")
+endif()

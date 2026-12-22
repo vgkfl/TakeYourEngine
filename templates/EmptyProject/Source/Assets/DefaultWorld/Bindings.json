@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "resources": {
+    "dataCatalogs": [
+      {
+        "id": "tye.render.catalog",
+        "buildId": "tye-render-assets-1",
+        "library": ".tye/Build/Modules/tye_render.dylib"
+      }
+    ],
+    "importers": [
+      {
+        "id": "tye.render.assets",
+        "buildId": "tye-render-assets-1",
+        "version": "1.0.0",
+        "library": ".tye/Build/Modules/tye_render.dylib",
+        "extensions": [
+          ".shader",
+          ".material"
+        ]
+      }
+    ],
+    "representations": [
+      {
+        "stableType": "62351600a2209a1a",
+        "representation": "817eb8d7cf8650d5",
+        "recipe": "e2da1ef0386e9b98",
+        "catalogId": "tye.render.catalog",
+        "providerModuleId": "tye.render",
+        "codecId": "7729671ad1bf5fee"
+      },
+      {
+        "stableType": "cb6340d46c71bd26",
+        "representation": "817eb8d7cf8650d5",
+        "recipe": "e2da1ef0386e9b98",
+        "catalogId": "tye.render.catalog",
+        "providerModuleId": "tye.render",
+        "codecId": "e4742dc8e0f9055a"
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 5,
+  "budget": {
+    "module": {"softMiB": 256, "admissionMiB": 384, "hardMiB": 448}
+  },
+  "projectManager": {
+    "manifest": ".tye/Build/Modules/tye_default_project_manager.dylib.manifest.json",
+    "launchProfile": ".tye/Profiles/Editor.json",
+    "restartOnChange": false
+  }
+}

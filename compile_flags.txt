@@ -1,0 +1,4 @@
+-std=c++20
+-Iengine/source
+-Ipackages/Math/Runtime/Math/include
+-Iengine/sdk/ModuleSdk/include

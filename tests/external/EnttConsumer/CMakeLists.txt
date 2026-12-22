@@ -1,0 +1,32 @@
+cmake_minimum_required(VERSION 3.20)
+project(TyeInstalledEntt LANGUAGES CXX)
+if(NOT IS_ABSOLUTE "${SDK_PREFIX}" OR NOT IS_ABSOLUTE "${OUTPUT_DIRECTORY}" OR NOT IS_ABSOLUTE "${ENTT_INPUT_DIR}")
+    message(FATAL_ERROR "Explicit local SDK, output and EnTT directories required")
+endif()
+foreach(input entt.hpp LICENSE)
+    if(NOT EXISTS "${ENTT_INPUT_DIR}/${input}")
+        message(FATAL_ERROR "Local EnTT input missing: ${input}; no download fallback")
+    endif()
+endforeach()
+file(SHA256 "${ENTT_INPUT_DIR}/entt.hpp" entt_hash)
+file(SHA256 "${ENTT_INPUT_DIR}/LICENSE" license_hash)
+if(NOT entt_hash STREQUAL "0c764ba30306173ed0b12b5bee1250541a64a6e2a863bbf25ea1828d2d200a53" OR
+   NOT license_hash STREQUAL "3e006921bc500b1284f13e5f880b7b5c3654d71f28f7cfab25a4553e343eec5b")
+    message(FATAL_ERROR "EnTT fixture requires the reviewed local 3.15.0 inputs")
+endif()
+find_package(TyeModuleSdk 13.0.0 EXACT CONFIG REQUIRED
+    PATHS "${SDK_PREFIX}/lib/cmake/TyeModuleSdk" NO_DEFAULT_PATH)
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+add_library(tye_installed_entt SHARED Consumer.cpp)
+target_link_libraries(tye_installed_entt PRIVATE TYE::ModuleSdk)
+target_include_directories(tye_installed_entt SYSTEM PRIVATE "${ENTT_INPUT_DIR}")
+set_target_properties(tye_installed_entt PROPERTIES
+    CXX_STANDARD 20 CXX_STANDARD_REQUIRED YES CXX_EXTENSIONS NO
+    CXX_VISIBILITY_PRESET hidden VISIBILITY_INLINES_HIDDEN YES
+    LIBRARY_OUTPUT_DIRECTORY "${OUTPUT_DIRECTORY}")
+if(NOT MSVC)
+    target_compile_options(tye_installed_entt PRIVATE -Wall -Wextra -Wpedantic -Werror)
+endif()
+if(APPLE)
+    target_link_options(tye_installed_entt PRIVATE "-Wl,-exported_symbol,_TYE_LoadModuleBootstrap_v1")
+endif()

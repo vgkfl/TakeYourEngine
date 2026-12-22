@@ -1,0 +1,30 @@
+#ifndef TYE_FBX_MATERIAL_VIEW_H
+#define TYE_FBX_MATERIAL_VIEW_H
+
+#include <stdint.h>
+
+#define TYE_FBX_MATERIAL_VIEW_ID UINT64_C(0x5b1e35cd1b8e42f4)
+#define TYE_FBX_MATERIAL_VIEW_LAYOUT_HASH UINT64_C(0x33d6a5ea8a609de0)
+#define TYE_FBX_MATERIAL_VIEW_VERSION 1u
+#define TYE_FBX_MATERIAL_SLOT_ARRAY_ID UINT64_C(0x8c91e1bd205f14e2)
+#define TYE_FBX_MATERIAL_TEXT_ARRAY_ID UINT64_C(0x541cac57f9e335da)
+#define TYE_FBX_MATERIAL_SLOT_FORMAT UINT64_C(0xaca240d26695148b)
+#define TYE_FBX_MATERIAL_TEXT_FORMAT UINT64_C(0x70c9b26099ec152d)
+#define TYE_FBX_MATERIAL_CODEC_ID UINT64_C(0x7568a34497301368)
+#define TYE_FBX_MATERIAL_REPRESENTATION UINT64_C(0xa5296bf2fc2d584a)
+#define TYE_FBX_MATERIAL_RECIPE UINT64_C(0x39547a5c7af24981)
+
+#define TYE_FBX_MATERIAL_OPAQUE 0u
+#define TYE_FBX_MATERIAL_ALPHA_BLEND 1u
+
+typedef struct TyeFbxMaterialSlotV1 {
+    float BaseColorFactor[4];
+    uint32_t NameOffset;
+    uint32_t NameBytes;
+    uint32_t BaseColorImageOffset;
+    uint32_t BaseColorImageBytes;
+    uint32_t DoubleSided;
+    uint32_t BlendMode;
+} TyeFbxMaterialSlotV1;
+
+#endif

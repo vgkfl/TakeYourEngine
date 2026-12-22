@@ -1,0 +1,1 @@
+{"schemaVersion":2,"id":"tye.package.render_pipeline","version":"1.0.0","requiredPackages":[{"id":"tye.package.render_assets","version":"1.0.0"}],"requiredModules":[{"id":"tye.render","version":"1.0.0","scope":"static"}],"sourceRoot":"Source","projectConfiguration":{"name":"Ordered per-view render pipeline preparation"}}

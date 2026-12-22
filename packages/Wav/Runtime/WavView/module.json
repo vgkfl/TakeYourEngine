@@ -1,0 +1,1 @@
+{"schemaVersion":10,"id":"tye.wav.view","name":"PCM View","version":"1.0.0","kind":"ordinary","generationPolicy":"single_generation_only","binary":"tye_wav_view.dylib","abi":{"id":"tye.runtime.module","version":15},"dependencies":[],"hostServices":[],"tags":["wav","pcm","resource-view"]}

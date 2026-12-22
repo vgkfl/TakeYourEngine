@@ -1,0 +1,80 @@
+{
+  "version": 2,
+  "configurePresets": [
+    {
+      "name": "base",
+      "hidden": true,
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/.build/${presetName}",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "TYE_ONETBB_SOURCE_DIR": "${sourceDir}/.cache/third-party/onetbb"
+      }
+    },
+    {
+      "name": "kernel",
+      "inherits": "base",
+      "cacheVariables": {
+        "TYE_KERNEL_PACKAGE_ONLY": "ON"
+      }
+    },
+    {
+      "name": "desktop",
+      "inherits": "base",
+      "cacheVariables": {
+        "TYE_BUILD_STAGE2_WINDOW_SDL3": "ON",
+        "SDL3_DIR": "${sourceDir}/.cache/third-party/sdl3/3.4.16/sdk/share/cmake/SDL3",
+        "TYE_BUILD_STAGE2_ECS": "ON",
+        "TYE_ENTT_INPUT_DIR": "${sourceDir}/.cache/third-party/entt/3.15.0"
+      }
+    },
+    {
+      "name": "hub",
+      "inherits": "desktop",
+      "binaryDir": "${sourceDir}/hub/.build",
+      "cacheVariables": {
+        "TYE_HUB_PROJECT_SOURCE_DIR": "${sourceDir}/hub/Source"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "kernel",
+      "configurePreset": "kernel",
+      "targets": [
+        "kernel_package_checks"
+      ]
+    },
+    {
+      "name": "desktop",
+      "configurePreset": "desktop"
+    },
+    {
+      "name": "hub",
+      "configurePreset": "hub"
+    }
+  ],
+  "testPresets": [
+    {
+      "name": "kernel",
+      "configurePreset": "kernel",
+      "output": {
+        "outputOnFailure": true
+      }
+    },
+    {
+      "name": "desktop",
+      "configurePreset": "desktop",
+      "output": {
+        "outputOnFailure": true
+      }
+    },
+    {
+      "name": "hub",
+      "configurePreset": "hub",
+      "output": {
+        "outputOnFailure": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 10,
+  "id": "tye.ecs.script",
+  "name": "ECS Script",
+  "version": "2.0.0",
+  "kind": "ordinary",
+  "generationPolicy": "multi_generation",
+  "binary": "tye_ecs_script.dylib",
+  "abi": {"id": "tye.runtime.module", "version": 15},
+  "dependencies": [
+    {"id": "tye.ecs", "minInclusive": "2.0.0", "maxExclusive": "3.0.0"}
+  ],
+  "hostServices": [],
+  "tags": ["ecs", "script"]
+}

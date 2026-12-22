@@ -1,0 +1,11 @@
+if(NOT DEFINED COMPILE_COMMANDS)
+    message(FATAL_ERROR "COMPILE_COMMANDS is required")
+endif()
+
+file(READ "${COMPILE_COMMANDS}" commands)
+string(REGEX MATCHALL "[^\n]*tye_core[^\n]*" core_commands "${commands}")
+foreach(command IN LISTS core_commands)
+    if(command MATCHES "FakeFBX|FakeFbx|resource_plugins|Mesh\\.hpp|Image\\.hpp|OBJ")
+        message(FATAL_ERROR "tye_core compilation contains a business resource dependency: ${command}")
+    endif()
+endforeach()

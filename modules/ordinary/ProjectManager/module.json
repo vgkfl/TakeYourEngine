@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 10,
+  "id": "tye.project.default",
+  "name": "Default ProjectManager",
+  "version": "2.0.0",
+  "kind": "ordinary",
+  "generationPolicy": "single_generation_only",
+  "binary": "tye_default_project_manager.dylib",
+  "abi": {
+    "id": "tye.runtime.module",
+    "version": 15
+  },
+  "dependencies": [],
+  "hostServices": [],
+  "tags": [],
+  "protocols": [
+    {
+      "id": "93664c473de71b6a",
+      "version": 2,
+      "hash": "65feea55334ab4ae",
+      "minimumPrefix": 48,
+      "tableBytes": 48,
+      "scope": 1,
+      "lifetime": 3,
+      "required": true
+    }
+  ],
+  "hostRequests": [],
+  "objects": [],
+  "contracts": [],
+  "capabilities": {
+    "async": null,
+    "plan": null,
+    "location": null
+  },
+  "identity": {
+    "packageRevision": 1,
+    "declarationHash": "eefd182d453f6efe",
+    "manifestFingerprint": "ca47327a0943be70",
+    "planInputFingerprint": "911ace25dcb14cee"
+  }
+}

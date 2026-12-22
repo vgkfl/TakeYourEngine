@@ -1,0 +1,21 @@
+cmake_minimum_required(VERSION 3.20)
+project(TyeInstalledGenericProbe LANGUAGES C)
+foreach(required SDK_PREFIX FIXTURE_SOURCE OUTPUT_DIRECTORY)
+    if(NOT DEFINED ${required} OR NOT IS_ABSOLUTE "${${required}}")
+        message(FATAL_ERROR "${required} must be an absolute local path")
+    endif()
+endforeach()
+if(NOT EXISTS "${SDK_PREFIX}/include/ModuleManager/include/Interface/tye/module/RuntimeModuleCApi.h")
+    message(FATAL_ERROR "Installed module C contract missing")
+endif()
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+add_library(tye_generic_probe SHARED "${FIXTURE_SOURCE}")
+target_include_directories(tye_generic_probe PRIVATE "${SDK_PREFIX}/include")
+target_compile_definitions(tye_generic_probe PRIVATE TYE_GENERIC_CAPABILITY_PROBE=1)
+set_target_properties(tye_generic_probe PROPERTIES
+    C_STANDARD 11 C_STANDARD_REQUIRED YES C_EXTENSIONS NO C_VISIBILITY_PRESET hidden
+    LIBRARY_OUTPUT_DIRECTORY "${OUTPUT_DIRECTORY}")
+if(NOT MSVC)
+    target_compile_options(tye_generic_probe PRIVATE -Wall -Wextra -Wpedantic -Werror)
+endif()
+# Local source and installed C headers only. No dependencies or download steps.

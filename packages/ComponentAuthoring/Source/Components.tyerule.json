@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "tye.adapter.ecs.components",
+  "version": 1,
+  "tags": ["TYE_ECS_COMPONENT", "TYE_ECS_MARKER", "TYE_ECS_TAG", "TYE_ECS_LAYER", "TYE_ECS_COMPONENT_READONLY", "TYE_ECS_COMPONENT_TRANSIENT", "TYE_ECS_COMPONENT_CATALOG"],
+  "after": ["tye.adapter.assembly"],
+  "extensions": [".h", ".hpp"],
+  "processor": "Components.py",
+  "options": {"schemaLock": ".tye/Schemas/Components.{scope}.schema.lock.json"}
+}

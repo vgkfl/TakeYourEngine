@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "id": "tye.adapter.ecs.scripts",
+  "version": 1,
+  "tags": ["TYE_ECS_SCRIPT", "TYE_ECS_SCRIPT_READONLY", "TYE_ECS_SCRIPT_TRANSIENT"],
+  "extensions": [".h", ".hpp"],
+  "processor": "Scripts.py"
+}

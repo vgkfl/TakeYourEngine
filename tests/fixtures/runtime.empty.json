@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 4,
+  "projectManager": {
+    "manifest": "ProjectManager/module.json",
+    "projectRoot": "Project",
+    "restartOnChange": false
+  },
+  "scheduler": {
+    "ambiguousAccessPolicy": "reject"
+  }
+}

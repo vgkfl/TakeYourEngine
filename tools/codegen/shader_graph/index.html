@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TYE Shader Graph</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="graph.js"></script>
+    <script defer src="editor.js"></script>
+</head>
+<body>
+    <header class="toolbar">
+        <h1>TYE <span>Shader Graph</span></h1>
+        <div class="toolbar-actions">
+            <label class="asset-name" for="asset-name">文件名
+                <input id="asset-name" value="Grayscale" maxlength="64" autocomplete="off">
+            </label>
+            <button id="open" type="button">打开图</button>
+            <button id="save" type="button">保存图</button>
+            <button id="undo" type="button" title="撤销">撤销</button>
+            <button id="redo" type="button" title="重做">重做</button>
+            <button id="export" class="primary" type="button">导出 Shader</button>
+        </div>
+        <input id="open-file" type="file" accept=".json,application/json" hidden>
+    </header>
+
+    <main class="workspace">
+        <aside class="palette" aria-labelledby="palette-title">
+            <h2 id="palette-title">添加节点</h2>
+            <div id="node-types"></div>
+        </aside>
+        <section class="graph" aria-labelledby="graph-title">
+            <header class="panel-heading">
+                <h2 id="graph-title">全屏颜色图</h2>
+                <span id="count"></span>
+            </header>
+            <div class="graph-body" id="graph-body">
+                <div id="viewport" tabindex="0" aria-label="可滚动的节点画布">
+                    <div id="board"></div>
+                </div>
+                <canvas id="wires" aria-hidden="true"></canvas>
+            </div>
+            <p id="status" role="status">选中一个输出端口，再选要连接的输入。</p>
+        </section>
+        <aside class="inspector" aria-labelledby="inspector-title">
+            <h2 id="inspector-title">节点属性</h2>
+            <div id="properties"></div>
+            <details>
+                <summary>生成的 HLSL</summary>
+                <pre id="hlsl" tabindex="0"></pre>
+            </details>
+        </aside>
+    </main>
+
+    <dialog id="downloads" aria-labelledby="export-title">
+        <form method="dialog">
+            <h2 id="export-title">导出全屏 Shader</h2>
+            <div id="download-links">
+                <p>将两个文件保存到同一个目录。</p>
+                <a id="download-hlsl" class="action primary" href="">下载 HLSL</a>
+                <a id="download-manifest" class="action" href="">下载描述文件</a>
+            </div>
+            <button type="submit">完成</button>
+        </form>
+    </dialog>
+</body>
+</html>

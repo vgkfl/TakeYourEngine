@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 10,
+  "id": "tye.image.view",
+  "name": "Image View",
+  "version": "1.0.0",
+  "kind": "ordinary",
+  "generationPolicy": "single_generation_only",
+  "binary": "tye_image_view.dylib",
+  "abi": {"id": "tye.runtime.module", "version": 15},
+  "dependencies": [],
+  "hostServices": [],
+  "tags": ["image", "resource-view", "texture"]
+}

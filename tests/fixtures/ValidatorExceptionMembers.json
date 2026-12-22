@@ -1,0 +1,18 @@
+{
+  "reason": "Filtered Clang AST omits referenced member declarations. Result accessors in Result.hpp and identity IsValid methods in AsyncRuntimeTypes.hpp are explicitly noexcept and allocate no storage. This list acknowledges that limitation; it is not a whole-program exception proof. Any changed multiset fails the gate.",
+  "members": {
+    "Execution: indirect/member declaration unavailable: IsValid": 3,
+    "WorkRequest: indirect/member declaration unavailable: operator bool": 1,
+    "WorkRequest: indirect/member declaration unavailable: GetError": 1,
+    "WorkRequest: indirect/member declaration unavailable: Value": 1,
+    "LocalStateRequest: indirect/member declaration unavailable: operator bool": 1,
+    "LocalStateRequest: indirect/member declaration unavailable: GetError": 1,
+    "AccessPartition: indirect/member declaration unavailable: IsValid": 1,
+    "TaskGroupRequest: indirect/member declaration unavailable: operator bool": 3,
+    "TaskGroupRequest: indirect/member declaration unavailable: GetError": 3,
+    "TaskGroupRequest: indirect/member declaration unavailable: Value": 2,
+    "TaskRequest: indirect/member declaration unavailable: operator bool": 2,
+    "TaskRequest: indirect/member declaration unavailable: GetError": 2,
+    "TaskRequest: indirect/member declaration unavailable: Value": 2
+  }
+}

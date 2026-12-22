@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.22)
+project(GameUiSdk LANGUAGES CXX)
+enable_testing()
+find_package(TyeModuleSdk CONFIG REQUIRED)
+add_executable(game_ui_installed_cpp Consumer.cpp)
+target_compile_features(game_ui_installed_cpp PRIVATE cxx_std_20)
+target_link_libraries(game_ui_installed_cpp PRIVATE TYE::ModuleSdk)
+add_test(NAME game_ui_installed_cpp COMMAND game_ui_installed_cpp)

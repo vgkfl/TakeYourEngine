@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 2,
+  "id": "tye.adapter.data_contract_authoring",
+  "version": "1.0.0",
+  "requiredModules": [],
+  "sourceRoot": "Source",
+  "projectConfiguration": {"name": "Fixed data contract authoring", "language": "C++20"}
+}

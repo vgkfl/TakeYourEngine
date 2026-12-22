@@ -1,0 +1,11 @@
+if(NOT TARGET TYE::ModuleSdk)
+    find_package(TyeModuleSdk 13.0.0 EXACT CONFIG REQUIRED)
+endif()
+
+if(NOT TARGET TYE::ProjectManagerContract)
+    add_library(TYE::ProjectManagerContract INTERFACE IMPORTED)
+    set_target_properties(TYE::ProjectManagerContract PROPERTIES
+        INTERFACE_INCLUDE_DIRECTORIES "@TYE_PROJECT_MANAGER_BUILD_INCLUDE_ROOTS@"
+        INTERFACE_COMPILE_FEATURES cxx_std_20
+        INTERFACE_LINK_LIBRARIES TYE::ModuleSdk)
+endif()

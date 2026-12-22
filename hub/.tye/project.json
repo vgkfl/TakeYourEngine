@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "id": "tye.hub.project",
+  "name": "TYE Hub",
+  "defaultLaunchProfile": ".tye/Profiles/Editor.json",
+  "cacheRoot": ".tye/Cache"
+}

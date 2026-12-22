@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 10,
+  "id": "tye.window.sdl3",
+  "name": "SDL3 Window",
+  "version": "1.0.0",
+  "kind": "launcher",
+  "generationPolicy": "single_generation_only",
+  "binary": "tye_window_sdl3.dylib",
+  "abi": {"id": "tye.runtime.module", "version": 15},
+  "dependencies": [],
+  "hostServices": [],
+  "tags": ["window", "sdl3"]
+}

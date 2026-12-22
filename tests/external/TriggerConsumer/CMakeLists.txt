@@ -1,0 +1,33 @@
+cmake_minimum_required(VERSION 3.20)
+project(TyeInstalledTrigger LANGUAGES C CXX)
+if(NOT IS_ABSOLUTE "${SDK_PREFIX}" OR NOT IS_ABSOLUTE "${OUTPUT_DIRECTORY}")
+    message(FATAL_ERROR "Absolute local SDK_PREFIX and OUTPUT_DIRECTORY required")
+endif()
+find_package(Threads REQUIRED)
+find_package(TyeModuleSdk 13.0.0 EXACT CONFIG REQUIRED
+    PATHS "${SDK_PREFIX}/lib/cmake/TyeModuleSdk" NO_DEFAULT_PATH)
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+add_library(tye_installed_trigger_c SHARED Consumer.c Source.c)
+target_include_directories(tye_installed_trigger_c PRIVATE "${SDK_PREFIX}/include")
+target_link_libraries(tye_installed_trigger_c PRIVATE Threads::Threads)
+add_library(tye_installed_trigger_sdk SHARED Consumer.cpp Source.c)
+target_link_libraries(tye_installed_trigger_sdk PRIVATE TYE::ModuleSdk Threads::Threads)
+set(consumer_targets tye_installed_trigger_c tye_installed_trigger_sdk)
+if(APPLE)
+    # This bounded fixture uses the local platform dispatch group exit fence.
+    add_library(tye_installed_snapshot SHARED Snapshot.cpp Source.c)
+    target_link_libraries(tye_installed_snapshot PRIVATE TYE::ModuleSdk Threads::Threads)
+    list(APPEND consumer_targets tye_installed_snapshot)
+endif()
+foreach(target IN LISTS consumer_targets)
+    set_target_properties(${target} PROPERTIES C_STANDARD 11 C_STANDARD_REQUIRED YES C_EXTENSIONS NO
+        CXX_STANDARD 20 CXX_STANDARD_REQUIRED YES CXX_EXTENSIONS NO
+        C_VISIBILITY_PRESET hidden CXX_VISIBILITY_PRESET hidden VISIBILITY_INLINES_HIDDEN YES
+        LIBRARY_OUTPUT_DIRECTORY "${OUTPUT_DIRECTORY}")
+    if(NOT MSVC)
+        target_compile_options(${target} PRIVATE -Wall -Wextra -Wpedantic -Werror)
+    endif()
+    if(APPLE)
+        target_link_options(${target} PRIVATE "-Wl,-exported_symbol,_TYE_LoadModuleBootstrap_v1")
+    endif()
+endforeach()

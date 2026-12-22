@@ -1,0 +1,22 @@
+# Build and local state
+.build/
+build*/
+.cache/
+artifacts/
+dist/
+.DS_Store
+**/.tye/Cache/
+**/.tye/Build/
+
+# Generated review captures and local design exports
+docs/assets/
+docs/design/workbench/**/review/
+
+# Project build rules are source
+!/templates/EmptyProject/Source/Engine/Build/
+/templates/EmptyProject/Source/Engine/Build/*
+!/templates/EmptyProject/Source/Engine/Build/CMakeLists.txt
+!/templates/EmptyProject/Source/Engine/Build/*.cmake
+
+__pycache__/
+*.pyc

@@ -1,0 +1,17 @@
+{
+  "catalogId": "tye.fake.secondary_data",
+  "buildId": "fake-secondary-data-build-1",
+  "types": [
+    {
+      "header": "tests/fixtures/resource_plugins/FakeFBX/include/Data/tye/fake_fbx/FakeFbxData.hpp",
+      "cppType": "tye::fake_data::Animation",
+      "typeId": "tye.fake.animation",
+      "schemaVersion": 1,
+      "transient": [],
+      "adapter": {
+        "header": "tests/fixtures/resource_plugins/FakeFBX/core/FakeAnimationResourceData.hpp",
+        "cppType": "tye::fake_data::AnimationResourceData"
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "resources": {
+    "Color": "Window.rendertexture.json",
+    "Depth": "Depth.rendertexture.json",
+    "Shadow": "Shadow.rendertexture.json"
+  },
+  "passes": [
+    {"id":"Shadow","operation":"DirectionalShadow","depth":"Shadow"},
+    {"id":"Clear","operation":"Clear","color":"Color","depth":"Depth"},
+    {"id":"Sky","operation":"Sky","color":"Color@Clear","depth":"Depth@Clear"},
+    {"id":"Opaque","operation":"Forward","color":"Color@Sky","depth":"Depth@Sky","shadow":"Shadow@Shadow"},
+    {"id":"Present","operation":"Output","color":"Color@Opaque"}
+  ]
+}

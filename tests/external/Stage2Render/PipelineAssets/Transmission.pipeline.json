@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "resources": {
+    "Seed": "Color.rendertexture.json",
+    "Transmission": "Color.rendertexture.json",
+    "Scene": "Window.rendertexture.json",
+    "Depth": "Depth.rendertexture.json"
+  },
+  "passes": [
+    {"id":"Seed","operation":"Clear","color":"Seed","depth":"Depth"},
+    {"id":"Puppet","operation":"Fullscreen","source":"Seed@Seed","color":"Transmission",
+     "materials":["OpaquePuppet.fullscreen.json","TintedPuppet.fullscreen.json"],"materialSlot":1},
+    {"id":"Screen","operation":"Fullscreen","source":"Transmission@Puppet","color":"Scene",
+     "materials":["Screen.fullscreen.json"]},
+    {"id":"Present","operation":"Output","color":"Scene@Screen"}
+  ]
+}

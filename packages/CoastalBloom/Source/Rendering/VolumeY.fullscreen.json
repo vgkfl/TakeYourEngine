@@ -1,0 +1,1 @@
+{"schemaVersion": 1, "shader": "VolumeBlur.metal", "parameters": [0, 1, 0.3, 0]}

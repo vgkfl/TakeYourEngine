@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.20)
+project(ProjectPackageSdk LANGUAGES CXX)
+find_package(TyeProjectManagerContract CONFIG REQUIRED)
+enable_testing()
+add_executable(project_package_sdk Consumer.cpp)
+target_compile_features(project_package_sdk PRIVATE cxx_std_20)
+target_link_libraries(project_package_sdk PRIVATE TYE::ProjectManagerContract)
+add_test(NAME project_package_installed_contract COMMAND project_package_sdk)

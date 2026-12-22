@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 10,
+  "id": "tye.ui",
+  "name": "Ui",
+  "version": "0.2.0",
+  "kind": "ordinary",
+  "generationPolicy": "multi_generation",
+  "binary": "tye_ui.dylib",
+  "abi": {"id": "tye.runtime.module", "version": 15},
+  "dependencies": [],
+  "hostServices": [],
+  "tags": ["ui", "rmlui", "opt-in"]
+}

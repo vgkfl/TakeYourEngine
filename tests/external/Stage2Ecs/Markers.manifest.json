@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "components": [
+    {"header":"MarkerComponents.hpp", "cppType":"marker_test::Position", "stableName":"test.marker.position", "displayName":"Position", "version":1},
+    {"header":"MarkerComponents.hpp", "cppType":"marker_test::Player", "stableName":"test.marker.player", "displayName":"Player", "version":1, "kind":"tag"},
+    {"header":"MarkerComponents.hpp", "cppType":"marker_test::Selected", "stableName":"test.marker.selected", "displayName":"Selected", "version":1, "kind":"tag"},
+    {"header":"MarkerComponents.hpp", "cppType":"marker_test::Solid", "stableName":"test.marker.solid", "displayName":"Solid", "version":1, "kind":"layer"},
+    {"header":"MarkerComponents.hpp", "cppType":"marker_test::Hidden", "stableName":"test.marker.hidden", "displayName":"Hidden", "version":1, "kind":"marker"}
+  ]
+}

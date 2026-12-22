@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 2,
+  "name": "Default World",
+  "validation": "safe",
+  "install": [
+    "tye.ecs",
+    "tye.transform",
+    "tye.transform.ecs",
+    "tye.render",
+    "tye.ui",
+    "tye.window.sdl3",
+    "tye.editor",
+    "tye.project.default_world",
+    "tye.project.workspace.editor",
+    "tye.scene_document"
+  ],
+  "optionalCommands": [],
+  "commandPortDependencies": [
+    {
+      "firstModule": "tye.project.default_world",
+      "firstPort": "tye.project.default_world.seed",
+      "secondModule": "tye.project.workspace.editor",
+      "secondPort": "tye.project.workspace.editor.apply_edits",
+      "activationModule": "tye.project.workspace.editor"
+    },
+    {
+      "firstModule": "tye.project.workspace.editor",
+      "firstPort": "tye.project.workspace.editor.apply_edits",
+      "secondModule": "tye.ecs",
+      "secondPort": "tye.ecs.command.structural_commit",
+      "activationModule": "tye.project.workspace.editor"
+    },
+    {
+      "firstModule": "tye.ecs",
+      "firstPort": "tye.ecs.command.structural_commit",
+      "secondModule": "tye.project.default_world",
+      "secondPort": "tye.project.default_world.initialize",
+      "activationModule": "tye.project.default_world"
+    },
+    {
+      "firstModule": "tye.project.default_world",
+      "firstPort": "tye.project.default_world.initialize",
+      "secondModule": "tye.transform.ecs",
+      "secondPort": "tye.transform.command.propagate",
+      "activationModule": "tye.project.default_world"
+    },
+    {
+      "firstModule": "tye.transform.ecs",
+      "firstPort": "tye.transform.command.propagate",
+      "secondModule": "tye.project.default_world",
+      "secondPort": "tye.project.default_world.publish",
+      "activationModule": "tye.project.default_world"
+    },
+    {
+      "firstModule": "tye.project.default_world",
+      "firstPort": "tye.project.render.prepare",
+      "secondModule": "tye.project.default_world",
+      "secondPort": "tye.project.default_world.views",
+      "activationModule": "tye.project.default_world"
+    },
+    {
+      "firstModule": "tye.project.default_world",
+      "firstPort": "tye.project.default_world.views",
+      "secondModule": "tye.window.sdl3",
+      "secondPort": "tye.window.sdl3.command.present",
+      "activationModule": "tye.project.default_world"
+    },
+    {
+      "firstModule": "tye.project.default_world",
+      "firstPort": "tye.project.default_world.views",
+      "secondModule": "tye.project.workspace.editor",
+      "secondPort": "tye.project.workspace.editor.publish",
+      "activationModule": "tye.project.workspace.editor"
+    }
+  ],
+  "entities": [
+    {
+      "id": "00000000000000010000000000000001",
+      "name": "Skybox",
+      "parent": "00000000000000000000000000000000",
+      "records": [
+        {
+          "enabled": true,
+          "fields": [
+            {
+              "id": "0000000000000001",
+              "kind": "bool",
+              "value": true
+            },
+            {
+              "id": "0000000000000002",
+              "kind": "float3",
+              "value": [
+                0.430999994,
+                0.493999988,
+                0.611999989
+              ]
+            },
+            {
+              "id": "0000000000000003",
+              "kind": "float3",
+              "value": [
+                0.651000023,
+                0.725000024,
+                0.815999985
+              ]
+            },
+            {
+              "id": "0000000000000004",
+              "kind": "float3",
+              "value": [
+                0.344999999,
+                0.344999999,
+                0.344999999
+              ]
+            },
+            {
+              "id": "0000000000000005",
+              "kind": "float32",
+              "value": 1
+            },
+            {
+              "id": "0000000000000006",
+              "kind": "float32",
+              "value": 0.349999994
+            }
+          ],
+          "kind": "component",
+          "schema": "f7d2d6377ff97e06",
+          "type": "0092e0460d1ce0fd",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "instances": [
+    {
+      "id": "7097779440ac45ba986011651f07c37e",
+      "asset": {
+        "asset": "6c68dc0a63014e7781d41719119de152",
+        "subresource": ""
+      },
+      "overrides": []
+    }
+  ]
+}

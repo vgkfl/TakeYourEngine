@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 2,
+  "id": "tye.package.editor_windows",
+  "version": "1.0.0",
+  "requiredModules": [{"id":"tye.editor","version":"0.1.0","scope":"static"}],
+  "requiredPackages": [],
+  "sourceRoot": "Source",
+  "projectConfiguration": {"name":"Default editor windows"}
+}

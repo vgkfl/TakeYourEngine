@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 10,
+  "id": "tye.real.ecs",
+  "name": "Real ECS",
+  "version": "1.0.0",
+  "kind": "ordinary",
+  "generationPolicy": "multi_generation",
+  "binary": "tye_real_ecs_v1.dylib",
+  "abi": {
+    "id": "tye.runtime.module",
+    "version": 15
+  },
+  "dependencies": [],
+  "hostServices": [],
+  "tags": [
+    "ecs"
+  ],
+  "protocols": [
+    {
+      "id": "749230e65390d9f0",
+      "version": 1,
+      "hash": "4cfbed3ad7994748",
+      "minimumPrefix": 56,
+      "tableBytes": 56,
+      "scope": 2,
+      "lifetime": 3,
+      "required": true
+    },
+    {
+      "id": "93664c473de71b6a",
+      "version": 2,
+      "hash": "65feea55334ab4ae",
+      "minimumPrefix": 48,
+      "tableBytes": 48,
+      "scope": 1,
+      "lifetime": 3,
+      "required": true
+    }
+  ],
+  "hostRequests": [],
+  "objects": [
+    {
+      "kind": 1,
+      "id": "995c0812672264f3",
+      "planRole": 1
+    }
+  ],
+  "contracts": [
+    {
+      "kind": "exported_control",
+      "count": 1,
+      "hash": "2d1a2c77a59a2a03"
+    }
+  ],
+  "capabilities": {
+    "async": null,
+    "plan": {
+      "viewVersion": 1,
+      "viewHash": "bfb02175ff19179b",
+      "viewPrefixBytes": 112,
+      "minSourceSnapshotBytes": "0000000000000000",
+      "minGenerationPlanBytes": "0000000000000000",
+      "minSourceRecords": 0,
+      "minGenerationRecords": 0
+    },
+    "location": null
+  },
+  "identity": {
+    "packageRevision": 1,
+    "declarationHash": "8be38d0c88a33304",
+    "manifestFingerprint": "1a0bbb81a78b05a4",
+    "planInputFingerprint": "afa80d2957fb22e0"
+  }
+}

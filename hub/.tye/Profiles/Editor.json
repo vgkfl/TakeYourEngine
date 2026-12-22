@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 3,
+  "id": "tye-hub-editor",
+  "resources": {
+    "assetRoot": "Source/Assets",
+    "updates": {
+      "watch": false,
+      "pollMilliseconds": 250,
+      "maxPendingMiB": 16,
+      "maxPendingMiBPerSource": 8,
+      "maxConcurrentPrepares": 1,
+      "dirtyPolicy": "reject"
+    },
+    "dataCatalogs": [],
+    "importers": [],
+    "representations": []
+  },
+  "modules": [
+    {"manifest": ".tye/Build/Modules/tye_window_sdl3.dylib.manifest.json", "watch": false},
+    {"manifest": ".tye/Build/Modules/tye_editor.dylib.manifest.json", "watch": false},
+    {"manifest": ".tye/Build/Modules/tye_hub_project.dylib.manifest.json", "watch": false}
+  ],
+  "staticInstall": ["tye.window.sdl3", "tye.editor", "tye.hub.project"],
+  "worlds": [
+    {
+      "key": "hub",
+      "name": "TYE Hub",
+      "validation": "safe",
+      "startActive": true,
+      "install": ["tye.window.sdl3", "tye.editor", "tye.hub.project"],
+      "commandPortDependencies": []
+    }
+  ]
+}

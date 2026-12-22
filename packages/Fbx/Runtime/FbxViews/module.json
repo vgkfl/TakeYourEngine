@@ -1,0 +1,1 @@
+{"schemaVersion":10,"id":"tye.fbx.views","name":"FBX resource views","version":"1.0.0","kind":"ordinary","generationPolicy":"single_generation_only","binary":"tye_fbx_views.dylib","abi":{"id":"tye.runtime.module","version":15},"dependencies":[],"hostServices":[],"tags":["fbx","resource-view"]}

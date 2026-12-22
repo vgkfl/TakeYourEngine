@@ -1,0 +1,8 @@
+/Source/Engine/Data/
+/.tye/Index/
+/.tye/Cache/
+/.tye/Build/
+/.tye/Logs/
+/.tye/User/
+/.tye/last-preview.png
+.Scripts.create.lock

@@ -1,0 +1,2280 @@
+[
+{"canonical":"packages/SceneContent/Runtime/SceneContent/include/Support/tye/scene_content/ContentSourceProjection.hpp","owner":"SceneContent","category":"Support","old":"tye/scene_content/ContentSourceProjection.hpp","include":"SceneContent/include/Support/tye/scene_content/ContentSourceProjection.hpp"},
+{"canonical":"packages/SceneDocument/Runtime/SceneDocument/include/Support/tye/scene_document/PrefabComposition.hpp","owner":"SceneDocument","category":"Support","old":"tye/scene_document/PrefabComposition.hpp","include":"SceneDocument/include/Support/tye/scene_document/PrefabComposition.hpp"},
+{"canonical":"packages/SceneContent/Runtime/SceneContent/include/Support/tye/scene_content/ImportAssetAuthor.hpp","owner":"SceneContent","category":"Support","old":"tye/scene_content/ImportAssetAuthor.hpp","include":"SceneContent/include/Support/tye/scene_content/ImportAssetAuthor.hpp"},
+{"canonical":"packages/SceneContent/Runtime/SceneContent/include/Support/tye/scene_content/DataAssetAuthor.hpp","owner":"SceneContent","category":"Support","old":"tye/scene_content/DataAssetAuthor.hpp","include":"SceneContent/include/Support/tye/scene_content/DataAssetAuthor.hpp"},
+{"canonical":"packages/SceneContent/Runtime/SceneContent/include/Support/tye/scene_content/DataAssetBinding.hpp","owner":"SceneContent","category":"Support","old":"tye/scene_content/DataAssetBinding.hpp","include":"SceneContent/include/Support/tye/scene_content/DataAssetBinding.hpp"},
+{"canonical":"packages/SceneDocument/Runtime/SceneDocument/include/Support/tye/scene_document/DataAssetDocument.hpp","owner":"SceneDocument","category":"Support","old":"tye/scene_document/DataAssetDocument.hpp","include":"SceneDocument/include/Support/tye/scene_document/DataAssetDocument.hpp"},
+{"canonical":"packages/RenderEcs/Runtime/RenderEcs/include/Support/tye/render_ecs/PreparedMaterialRecipe.hpp","owner":"RenderEcs","category":"Support","old":"tye/render_ecs/PreparedMaterialRecipe.hpp","include":"RenderEcs/include/Support/tye/render_ecs/PreparedMaterialRecipe.hpp"},
+{"canonical":"packages/RenderEcs/Runtime/RenderEcs/include/Support/tye/render_ecs/MaterialImages.hpp","owner":"RenderEcs","category":"Support","old":"tye/render_ecs/MaterialImages.hpp","include":"RenderEcs/include/Support/tye/render_ecs/MaterialImages.hpp"},
+{"canonical":"packages/RenderEcs/Runtime/RenderEcs/include/Support/tye/render_ecs/MaterialRecipeBinding.hpp","owner":"RenderEcs","category":"Support","old":"tye/render_ecs/MaterialRecipeBinding.hpp","include":"RenderEcs/include/Support/tye/render_ecs/MaterialRecipeBinding.hpp"},
+{"canonical":"packages/Wav/Runtime/WavView/include/Interface/tye/wav/PcmView.h","owner":"WavView","category":"Interface","old":"tye/wav/PcmView.h","include":"WavView/include/Interface/tye/wav/PcmView.h"},
+{"canonical":"packages/Wav/Runtime/WAV/include/Support/tye/wav/PcmDataCatalogImplementation.inl","owner":"WAV","category":"Support","old":"tye/wav/PcmDataCatalogImplementation.inl","include":"WAV/include/Support/tye/wav/PcmDataCatalogImplementation.inl"},
+{"canonical":"engine/source/common/include/coreOnly/tye/common/KernelBuildFeatures.hpp","owner":"common","category":"coreOnly","old":"tye/common/KernelBuildFeatures.hpp","include":"common/include/coreOnly/tye/common/KernelBuildFeatures.hpp"},
+{"canonical":"engine/sdk/ModuleSdk/include/Support/tye/common/HostSynchronization.hpp","owner":"ModuleSdk","category":"Support","old":"tye/common/HostSynchronization.hpp","include":"ModuleSdk/include/Support/tye/common/HostSynchronization.hpp"},
+{"canonical":"packages/RenderEcs/Runtime/RenderEcs/include/Support/tye/render_ecs/ComponentDefinitions.hpp","owner":"RenderEcs","category":"Support","old":"tye/render_ecs/ComponentDefinitions.hpp","include":"RenderEcs/include/Support/tye/render_ecs/ComponentDefinitions.hpp"},
+{"canonical":"packages/TransformEcs/Runtime/TransformEcs/include/Support/tye/transform_ecs/WorldApi.hpp","owner":"TransformEcs","category":"Support","old":"tye/transform_ecs/WorldApi.hpp","include":"TransformEcs/include/Support/tye/transform_ecs/WorldApi.hpp"},
+{"canonical":"packages/InputWindow/Runtime/InputWindow/include/Support/tye/input_window/WindowInput.hpp","owner":"InputWindow","category":"Support","old":"tye/input_window/WindowInput.hpp","include":"InputWindow/include/Support/tye/input_window/WindowInput.hpp"},
+{"canonical":"modules/core/Render/include/Data/tye/render/SourceHandle.hpp","owner":"Render","category":"Data","old":"tye/render/SourceHandle.hpp","include":"Render/include/Data/tye/render/SourceHandle.hpp"},
+{"canonical":"packages/RenderEcs/Runtime/RenderEcs/include/Data/tye/render_ecs/MeshRenderer.hpp","owner":"RenderEcs","category":"Data","old":"tye/render_ecs/MeshRenderer.hpp","include":"RenderEcs/include/Data/tye/render_ecs/MeshRenderer.hpp"},
+{"canonical":"packages/RenderEcs/Runtime/RenderEcs/include/Data/tye/render_ecs/Camera.hpp","owner":"RenderEcs","category":"Data","old":"tye/render_ecs/Camera.hpp","include":"RenderEcs/include/Data/tye/render_ecs/Camera.hpp"},
+{"canonical":"packages/RenderEcs/Runtime/RenderEcs/include/Support/tye/render_ecs/CameraPreparation.hpp","owner":"RenderEcs","category":"Support","old":"tye/render_ecs/CameraPreparation.hpp","include":"RenderEcs/include/Support/tye/render_ecs/CameraPreparation.hpp"},
+{"canonical":"packages/RenderEcs/Runtime/RenderEcs/include/Support/tye/render_ecs/ComponentTraits.hpp","owner":"RenderEcs","category":"Support","old":"tye/render_ecs/ComponentTraits.hpp","include":"RenderEcs/include/Support/tye/render_ecs/ComponentTraits.hpp"},
+{"canonical":"packages/RenderEcs/Runtime/RenderEcs/include/Support/tye/render_ecs/RenderPreparation.hpp","owner":"RenderEcs","category":"Support","old":"tye/render_ecs/RenderPreparation.hpp","include":"RenderEcs/include/Support/tye/render_ecs/RenderPreparation.hpp"},
+{"canonical":"packages/RenderAssets/Runtime/RenderAssets/include/Support/tye/render_assets/AssetInputs.hpp","owner":"RenderAssets","category":"Support","old":"tye/render_assets/AssetInputs.hpp","include":"RenderAssets/include/Support/tye/render_assets/AssetInputs.hpp"},
+{"canonical":"packages/RenderPipeline/Runtime/RenderPipeline/include/Support/tye/render_pipeline/Pipeline.hpp","owner":"RenderPipeline","category":"Support","old":"tye/render_pipeline/Pipeline.hpp","include":"RenderPipeline/include/Support/tye/render_pipeline/Pipeline.hpp"},
+{"canonical":"packages/EditorWindows/Runtime/EditorWindows/include/Support/tye/editor_windows/Defaults.hpp","owner":"EditorWindows","category":"Support","old":"tye/editor_windows/Defaults.hpp","include":"EditorWindows/include/Support/tye/editor_windows/Defaults.hpp"},
+{"canonical":"packages/EditorWindows/Runtime/EditorWindows/include/Support/tye/editor_windows/WorldWindow.hpp","owner":"EditorWindows","category":"Support","old":"tye/editor_windows/WorldWindow.hpp","include":"EditorWindows/include/Support/tye/editor_windows/WorldWindow.hpp"},
+{"canonical":"packages/SceneChannels/Runtime/SceneChannels/include/Support/tye/scene_channels/Channels.hpp","owner":"SceneChannels","category":"Support","old":"tye/scene_channels/Channels.hpp","include":"SceneChannels/include/Support/tye/scene_channels/Channels.hpp"},
+{"canonical":"packages/TransformEcs/Runtime/TransformEcs/include/Support/tye/transform_ecs/TransformDataBinding.hpp","owner":"TransformEcs","category":"Support","old":"tye/transform_ecs/TransformDataBinding.hpp","include":"TransformEcs/include/Support/tye/transform_ecs/TransformDataBinding.hpp"},
+{"canonical":"packages/WorldAdapters/Runtime/WorldAdapters/include/Data/tye/world_adapters/Components.hpp","owner":"WorldAdapters","category":"Data","old":"tye/world_adapters/Components.hpp","include":"WorldAdapters/include/Data/tye/world_adapters/Components.hpp"},
+{"canonical":"packages/WorldAdapters/Runtime/WorldAdapters/include/Support/tye/world_adapters/Batch.hpp","owner":"WorldAdapters","category":"Support","old":"tye/world_adapters/Batch.hpp","include":"WorldAdapters/include/Support/tye/world_adapters/Batch.hpp"},
+{"canonical":"packages/WorldAdapters/Runtime/WorldAdapters/include/Support/tye/world_adapters/Systems.hpp","owner":"WorldAdapters","category":"Support","old":"tye/world_adapters/Systems.hpp","include":"WorldAdapters/include/Support/tye/world_adapters/Systems.hpp"},
+{"canonical":"engine/sdk/ModuleSdk/include/Interface/tye/data/DataLayoutCApi.h","owner":"ModuleSdk","category":"Interface","old":"tye/data/DataLayoutCApi.h","include":"ModuleSdk/include/Interface/tye/data/DataLayoutCApi.h"},
+{"canonical":"engine/sdk/ModuleSdk/include/Support/tye/common/DataLayout.hpp","owner":"ModuleSdk","category":"Support","old":"tye/common/DataLayout.hpp","include":"ModuleSdk/include/Support/tye/common/DataLayout.hpp"},
+{"canonical":"engine/sdk/ModuleSdk/include/Support/tye/module/DataLayoutCatalog.hpp","owner":"ModuleSdk","category":"Support","old":"tye/module/DataLayoutCatalog.hpp","include":"ModuleSdk/include/Support/tye/module/DataLayoutCatalog.hpp"},
+{"canonical":"modules/ordinary/Transform/include/Support/tye/transform/TrsDataLayout.generated.hpp","owner":"Transform","category":"Support","old":"tye/transform/TrsDataLayout.generated.hpp","include":"Transform/include/Support/tye/transform/TrsDataLayout.generated.hpp"},
+{"canonical":"modules/ordinary/Transform/include/Support/tye/transform/TrsValidation.hpp","owner":"Transform","category":"Support","old":"tye/transform/TrsValidation.hpp","include":"Transform/include/Support/tye/transform/TrsValidation.hpp"},
+{"canonical":"modules/ordinary/ProjectManager/include/Interface/tye/project/ProjectSourcePlanApi.hpp","owner":"ProjectManager","category":"Interface","old":"tye/project/ProjectSourcePlanApi.hpp","include":"ProjectManager/include/Interface/tye/project/ProjectSourcePlanApi.hpp"},
+{"canonical":"packages/GameUi/Runtime/Ui/include/Support/tye/ui/WindowInput.hpp","owner":"Ui","category":"Support","old":"tye/ui/WindowInput.hpp","include":"Ui/include/Support/tye/ui/WindowInput.hpp"},
+{"canonical":"packages/GameUi/Runtime/Ui/include/Data/tye/ui/Components.hpp","owner":"Ui","category":"Data","old":"tye/ui/Components.hpp","include":"Ui/include/Data/tye/ui/Components.hpp"},
+{"canonical":"packages/GameUi/Runtime/Ui/include/Support/tye/ui/ComponentSchema.hpp","owner":"Ui","category":"Support","old":"tye/ui/ComponentSchema.hpp","include":"Ui/include/Support/tye/ui/ComponentSchema.hpp"},
+{"canonical":"packages/GameUi/Runtime/Ui/include/Support/tye/ui/EcsUiScene.hpp","owner":"Ui","category":"Support","old":"tye/ui/EcsUiScene.hpp","include":"Ui/include/Support/tye/ui/EcsUiScene.hpp"},
+{"canonical":"packages/GameUi/Runtime/Ui/include/Support/tye/ui/EcsUiRuntime.hpp","owner":"Ui","category":"Support","old":"tye/ui/EcsUiRuntime.hpp","include":"Ui/include/Support/tye/ui/EcsUiRuntime.hpp"},
+{"canonical":"modules/ordinary/ProjectManager/include/Interface/tye/package/PackageManagerApi.hpp","owner":"ProjectManager","category":"Interface","old":"tye/package/PackageManagerApi.hpp","include":"ProjectManager/include/Interface/tye/package/PackageManagerApi.hpp"},
+  {"canonical":"packages/EcsScript/Runtime/EcsScript/include/Support/tye/ecs_script/ScriptTickPolicy.hpp","owner":"EcsScript","category":"Support","old":"tye/ecs_script/ScriptTickPolicy.hpp","include":"EcsScript/include/Support/tye/ecs_script/ScriptTickPolicy.hpp"},
+  {"canonical":"modules/ordinary/Editor/include/Support/tye/editor/EditHistory.hpp","owner":"Editor","category":"Support","old":"tye/editor/EditHistory.hpp","include":"Editor/include/Support/tye/editor/EditHistory.hpp"},
+  {"canonical":"modules/core/Ecs/include/Support/tye/ecs/ComponentFieldAccess.hpp","owner":"Ecs","category":"Support","old":"tye/ecs/ComponentFieldAccess.hpp","include":"Ecs/include/Support/tye/ecs/ComponentFieldAccess.hpp"},
+  {"canonical":"modules/core/Render/include/Support/tye/render/LightingValidation.hpp","owner":"Render","category":"Support","old":"tye/render/LightingValidation.hpp","include":"Render/include/Support/tye/render/LightingValidation.hpp"},
+  {"canonical":"modules/core/Render/include/Data/tye/render/Shader.hpp","owner":"Render","category":"Data","old":"tye/render/Shader.hpp","include":"Render/include/Data/tye/render/Shader.hpp"},
+  {"canonical":"modules/core/Render/include/Data/tye/render/Material.hpp","owner":"Render","category":"Data","old":"tye/render/Material.hpp","include":"Render/include/Data/tye/render/Material.hpp"},
+  {"canonical":"modules/core/Render/include/Support/tye/render/ShaderSchema.hpp","owner":"Render","category":"Support","old":"tye/render/ShaderSchema.hpp","include":"Render/include/Support/tye/render/ShaderSchema.hpp"},
+  {"canonical":"modules/core/Render/include/Support/tye/render/MaterialBinding.hpp","owner":"Render","category":"Support","old":"tye/render/MaterialBinding.hpp","include":"Render/include/Support/tye/render/MaterialBinding.hpp"},
+  {"canonical":"modules/core/Render/include/Support/tye/render/AssetCodec.hpp","owner":"Render","category":"Support","old":"tye/render/AssetCodec.hpp","include":"Render/include/Support/tye/render/AssetCodec.hpp"},
+  {"canonical":"modules/core/Render/include/Support/tye/render/MeshTangents.hpp","owner":"Render","category":"Support","old":"tye/render/MeshTangents.hpp","include":"Render/include/Support/tye/render/MeshTangents.hpp"},
+  {"canonical":"modules/core/Render/include/Interface/tye/render/AssetResourceView.hpp","owner":"Render","category":"Interface","old":"tye/render/AssetResourceView.hpp","include":"Render/include/Interface/tye/render/AssetResourceView.hpp"},
+  {
+    "canonical": "modules/core/Ecs/include/Interface/tye/ecs/EcsEntityRefApi.h",
+    "owner": "Ecs", "category": "Interface",
+    "old": "tye/ecs/EcsEntityRefApi.h",
+    "include": "Ecs/include/Interface/tye/ecs/EcsEntityRefApi.h"
+  },
+  {
+    "canonical": "packages/EcsScript/Runtime/EcsScript/include/Support/tye/ecs_script/ComponentHandle.hpp",
+    "owner": "EcsScript",
+    "category": "Support",
+    "old": "tye/ecs_script/ComponentHandle.hpp",
+    "include": "EcsScript/include/Support/tye/ecs_script/ComponentHandle.hpp"
+  },
+  {
+    "canonical": "packages/EcsScript/Runtime/EcsScript/include/Support/tye/ecs_script/Script.hpp",
+    "owner": "EcsScript", "category": "Support",
+    "old": "tye/ecs_script/Script.hpp",
+    "include": "EcsScript/include/Support/tye/ecs_script/Script.hpp"
+  },
+  {
+    "canonical": "engine/source/WorldManager/include/coreOnly/tye/world/OwnedSourceSnapshot.hpp",
+    "owner": "WorldManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/world/OwnedSourceSnapshot.hpp",
+    "include": "WorldManager/include/coreOnly/tye/world/OwnedSourceSnapshot.hpp"
+  },
+  {
+    "canonical": "engine/source/ModuleManager/include/Support/tye/module/HostRequest.hpp",
+    "owner": "ModuleManager",
+    "category": "Support",
+    "old": "tye/module/HostRequest.hpp",
+    "include": "ModuleManager/include/Support/tye/module/HostRequest.hpp"
+  },
+  {
+    "canonical": "engine/source/ModuleManager/include/Support/tye/module/HostRequestAuthor.h",
+    "owner": "ModuleManager",
+    "category": "Support",
+    "old": "tye/module/HostRequestAuthor.h",
+    "include": "ModuleManager/include/Support/tye/module/HostRequestAuthor.h"
+  },
+  {
+    "canonical": "engine/source/ModuleManager/include/Support/tye/module/ModuleManifestAuthor.hpp",
+    "owner": "ModuleManager",
+    "category": "Support",
+    "old": "tye/module/ModuleManifestAuthor.hpp",
+    "include": "ModuleManager/include/Support/tye/module/ModuleManifestAuthor.hpp"
+  },
+  {
+    "canonical": "engine/source/ModuleManager/include/Support/tye/module/ModuleManifestIdentity.hpp",
+    "owner": "ModuleManager",
+    "category": "Support",
+    "old": "tye/module/ModuleManifestIdentity.hpp",
+    "include": "ModuleManager/include/Support/tye/module/ModuleManifestIdentity.hpp"
+  },
+  {
+    "canonical": "engine/source/ModuleManager/include/Support/tye/module/ModuleDeclarationIdentity.h",
+    "owner": "ModuleManager",
+    "category": "Support",
+    "old": "tye/module/ModuleDeclarationIdentity.h",
+    "include": "ModuleManager/include/Support/tye/module/ModuleDeclarationIdentity.h"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/Support/tye/resource/ResourceAccess.hpp",
+    "owner": "ResourceManager",
+    "category": "Support",
+    "old": "tye/resource/ResourceAccess.hpp",
+    "include": "ResourceManager/include/Support/tye/resource/ResourceAccess.hpp"
+  },
+  {
+    "canonical": "engine/source/common/include/coreOnly/tye/common/HostInterfaceSupport.hpp",
+    "owner": "common",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/common/HostInterfaceSupport.hpp",
+    "include": "common/include/coreOnly/tye/common/HostInterfaceSupport.hpp"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/Interface/tye/resource/ResourceBorrowQueryCApi.h",
+    "owner": "ResourceManager",
+    "category": "Interface",
+    "old": "tye/resource/ResourceBorrowQueryCApi.h",
+    "include": "ResourceManager/include/Interface/tye/resource/ResourceBorrowQueryCApi.h"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/Interface/tye/resource/ResourceBindingCApi.h",
+    "owner": "ResourceManager",
+    "category": "Interface",
+    "old": "tye/resource/ResourceBindingCApi.h",
+    "include": "ResourceManager/include/Interface/tye/resource/ResourceBindingCApi.h"
+  },
+  {
+    "canonical": "engine/source/ModuleManager/include/Support/tye/module/StructuredTask.hpp",
+    "owner": "ModuleManager",
+    "category": "Support",
+    "old": "tye/module/StructuredTask.hpp",
+    "include": "ModuleManager/include/Support/tye/module/StructuredTask.hpp"
+  },
+  {
+    "canonical": "engine/source/ModuleManager/include/Support/tye/module/AsyncWork.hpp",
+    "owner": "ModuleManager",
+    "category": "Support",
+    "old": "tye/module/AsyncWork.hpp",
+    "include": "ModuleManager/include/Support/tye/module/AsyncWork.hpp"
+  },
+  {
+    "canonical": "engine/source/ModuleManager/include/Interface/tye/module/TriggerOccurrenceCApi.h",
+    "owner": "ModuleManager",
+    "category": "Interface",
+    "old": "tye/module/TriggerOccurrenceCApi.h",
+    "include": "ModuleManager/include/Interface/tye/module/TriggerOccurrenceCApi.h"
+  },
+  {
+    "canonical": "engine/source/ModuleManager/include/Interface/tye/module/AccessTaskCApi.h",
+    "owner": "ModuleManager",
+    "category": "Interface",
+    "old": "tye/module/AccessTaskCApi.h",
+    "include": "ModuleManager/include/Interface/tye/module/AccessTaskCApi.h"
+  },
+  {
+    "canonical": "modules/ordinary/ProjectManager/include/Support/tye/project/WorldDocument.hpp",
+    "owner": "ProjectManager",
+    "category": "Support",
+    "old": "tye/project/WorldDocument.hpp",
+    "include": "ProjectManager/include/Support/tye/project/WorldDocument.hpp"
+  },
+  {
+    "canonical": "modules/ordinary/ProjectManager/include/Support/tye/project/ProjectLayout.hpp",
+    "owner": "ProjectManager",
+    "category": "Support",
+    "old": "tye/project/ProjectLayout.hpp",
+    "include": "ProjectManager/include/Support/tye/project/ProjectLayout.hpp"
+  },
+  {
+    "canonical": "modules/ordinary/ProjectManager/include/Interface/tye/project/ProjectAuthorFileApi.hpp",
+    "owner": "ProjectManager",
+    "category": "Interface",
+    "old": "tye/project/ProjectAuthorFileApi.hpp",
+    "include": "ProjectManager/include/Interface/tye/project/ProjectAuthorFileApi.hpp"
+  },
+  {
+    "canonical": "modules/ordinary/ProjectManager/include/Interface/tye/project/ProjectAssetApi.hpp",
+    "owner": "ProjectManager",
+    "category": "Interface",
+    "old": "tye/project/ProjectAssetApi.hpp",
+    "include": "ProjectManager/include/Interface/tye/project/ProjectAssetApi.hpp"
+  },
+  {
+    "canonical": "modules/ordinary/ProjectManager/include/Interface/tye/project/ProjectAssetIndexApi.hpp",
+    "owner": "ProjectManager",
+    "category": "Interface",
+    "old": "tye/project/ProjectAssetIndexApi.hpp",
+    "include": "ProjectManager/include/Interface/tye/project/ProjectAssetIndexApi.hpp"
+  },
+  {
+    "canonical": "modules/ordinary/ProjectManager/include/Support/tye/project/AssetMetadata.hpp",
+    "owner": "ProjectManager",
+    "category": "Support",
+    "old": "tye/project/AssetMetadata.hpp",
+    "include": "ProjectManager/include/Support/tye/project/AssetMetadata.hpp"
+  },
+  {
+    "canonical": "modules/ordinary/ProjectManager/include/Interface/tye/project/ProjectAuthorContextApi.hpp",
+    "owner": "ProjectManager",
+    "category": "Interface",
+    "old": "tye/project/ProjectAuthorContextApi.hpp",
+    "include": "ProjectManager/include/Interface/tye/project/ProjectAuthorContextApi.hpp"
+  },
+  {
+    "canonical": "modules/ordinary/ProjectManager/include/Support/tye/project/AuthoringBinding.hpp",
+    "owner": "ProjectManager",
+    "category": "Support",
+    "old": "tye/project/AuthoringBinding.hpp",
+    "include": "ProjectManager/include/Support/tye/project/AuthoringBinding.hpp"
+  },
+  {
+    "canonical": "modules/ordinary/ProjectManager/include/Interface/tye/project/ProjectManagerApi.hpp",
+    "owner": "ProjectManager",
+    "category": "Interface",
+    "old": "tye/project/ProjectManagerApi.hpp",
+    "include": "ProjectManager/include/Interface/tye/project/ProjectManagerApi.hpp"
+  },
+  {
+    "canonical": "modules/ordinary/ProjectManager/include/Interface/tye/project/ProjectLaunchIntentApi.hpp",
+    "owner": "ProjectManager",
+    "category": "Interface",
+    "old": "tye/project/ProjectLaunchIntentApi.hpp",
+    "include": "ProjectManager/include/Interface/tye/project/ProjectLaunchIntentApi.hpp"
+  },
+  {
+    "canonical": "modules/ordinary/ProjectManager/include/Interface/tye/project/ProjectWorkspacePanelApi.hpp",
+    "owner": "ProjectManager",
+    "category": "Interface",
+    "old": "tye/project/ProjectWorkspacePanelApi.hpp",
+    "include": "ProjectManager/include/Interface/tye/project/ProjectWorkspacePanelApi.hpp"
+  },
+  {
+    "canonical": "modules/ordinary/ProjectManager/include/Interface/tye/project/ProjectContextApi.hpp",
+    "owner": "ProjectManager",
+    "category": "Interface",
+    "old": "tye/project/ProjectContextApi.hpp",
+    "include": "ProjectManager/include/Interface/tye/project/ProjectContextApi.hpp"
+  },
+  {
+    "canonical": "modules/ordinary/ProjectManager/include/Support/tye/project/WorkspacePanelState.hpp",
+    "owner": "ProjectManager",
+    "category": "Support",
+    "old": "tye/project/WorkspacePanelState.hpp",
+    "include": "ProjectManager/include/Support/tye/project/WorkspacePanelState.hpp"
+  },
+  {
+    "canonical": "modules/ordinary/Animation/include/Interface/tye/animation/AnimationTypes.hpp",
+    "owner": "Animation",
+    "category": "Interface",
+    "old": "tye/animation/AnimationTypes.hpp",
+    "include": "Animation/include/Interface/tye/animation/AnimationTypes.hpp"
+  },
+  {
+    "canonical": "modules/ordinary/Animation/include/Support/tye/animation/PosePipeline.hpp",
+    "owner": "Animation",
+    "category": "Support",
+    "include": "Animation/include/Support/tye/animation/PosePipeline.hpp"
+  },
+  {
+    "canonical": "packages/AnimationEcs/Runtime/AnimationEcs/include/Data/tye/animation_ecs/Components.hpp",
+    "owner": "AnimationEcs",
+    "category": "Data",
+    "include": "AnimationEcs/include/Data/tye/animation_ecs/Components.hpp"
+  },
+  {
+    "canonical": "packages/AnimationEcs/Runtime/AnimationEcs/include/Support/tye/animation_ecs/ComponentDefinitions.hpp",
+    "owner": "AnimationEcs",
+    "category": "Support",
+    "include": "AnimationEcs/include/Support/tye/animation_ecs/ComponentDefinitions.hpp"
+  },
+  {
+    "canonical": "modules/ordinary/Animation/include/Interface/tye/animation/AnimationControlApi.hpp",
+    "owner": "Animation",
+    "category": "Interface",
+    "old": "tye/animation/AnimationControlApi.hpp",
+    "include": "Animation/include/Interface/tye/animation/AnimationControlApi.hpp"
+  },
+  {
+    "canonical": "packages/Fbx/Runtime/FbxViews/include/Interface/tye/fbx/ClipView.h",
+    "owner": "FBXClipView",
+    "category": "Interface",
+    "old": "tye/fbx/ClipView.h",
+    "include": "FBXClipView/include/Interface/tye/fbx/ClipView.h"
+  },
+  {
+    "canonical": "packages/Fbx/Runtime/FbxViews/include/Interface/tye/fbx/MaterialView.h",
+    "owner": "FBXMaterialView",
+    "category": "Interface",
+    "old": "tye/fbx/MaterialView.h",
+    "include": "FBXMaterialView/include/Interface/tye/fbx/MaterialView.h"
+  },
+  {
+    "canonical": "packages/Fbx/Runtime/FbxViews/include/Interface/tye/fbx/MeshView.h",
+    "owner": "FBXMeshView",
+    "category": "Interface",
+    "old": "tye/fbx/MeshView.h",
+    "include": "FBXMeshView/include/Interface/tye/fbx/MeshView.h"
+  },
+  {
+    "canonical": "packages/Fbx/Runtime/FbxViews/include/Interface/tye/fbx/SkinView.h",
+    "owner": "FBXSkinView",
+    "category": "Interface",
+    "old": "tye/fbx/SkinView.h",
+    "include": "FBXSkinView/include/Interface/tye/fbx/SkinView.h"
+  },
+  {
+    "canonical": "packages/Image/Runtime/ImageView/include/Interface/tye/image/ImageView.h",
+    "owner": "ImageView",
+    "category": "Interface",
+    "old": "tye/image/ImageView.h",
+    "include": "ImageView/include/Interface/tye/image/ImageView.h"
+  },
+  {
+    "canonical": "packages/Image/Runtime/Image/include/Data/tye/image/ImageData.hpp",
+    "owner": "Image",
+    "category": "Data",
+    "old": "tye/image/ImageData.hpp",
+    "include": "Image/include/Data/tye/image/ImageData.hpp"
+  },
+  {
+    "canonical": "packages/Image/Runtime/Image/include/Support/tye/image/ImageDataCatalog.hpp",
+    "owner": "Image",
+    "category": "Support",
+    "old": "tye/image/ImageDataCatalog.hpp",
+    "include": "Image/include/Support/tye/image/ImageDataCatalog.hpp"
+  },
+  {
+    "canonical": "packages/Image/Runtime/Image/include/Support/tye/image/ImageDataCatalogImplementation.inl",
+    "owner": "Image",
+    "category": "Support",
+    "old": "tye/image/ImageDataCatalogImplementation.inl",
+    "include": "Image/include/Support/tye/image/ImageDataCatalogImplementation.inl"
+  },
+  {
+    "canonical": "packages/Fbx/Runtime/FBX/include/Data/tye/fbx/FbxData.hpp",
+    "owner": "FBX",
+    "category": "Data",
+    "old": "tye/fbx/FbxData.hpp",
+    "include": "FBX/include/Data/tye/fbx/FbxData.hpp"
+  },
+  {
+    "canonical": "packages/Fbx/Runtime/FBX/include/Support/tye/fbx/FbxDataCatalog.hpp",
+    "owner": "FBX",
+    "category": "Support",
+    "old": "tye/fbx/FbxDataCatalog.hpp",
+    "include": "FBX/include/Support/tye/fbx/FbxDataCatalog.hpp"
+  },
+  {
+    "canonical": "packages/Fbx/Runtime/FBX/include/Support/tye/fbx/FbxDataCatalogImplementation.inl",
+    "owner": "FBX",
+    "category": "Support",
+    "old": "tye/fbx/FbxDataCatalogImplementation.inl",
+    "include": "FBX/include/Support/tye/fbx/FbxDataCatalogImplementation.inl"
+  },
+  {
+    "canonical": "modules/launcher/WindowSDL3/include/Interface/tye/window/WindowSDL3Api.hpp",
+    "owner": "WindowSDL3",
+    "category": "Interface",
+    "old": "tye/window/WindowSDL3Api.hpp",
+    "include": "WindowSDL3/include/Interface/tye/window/WindowSDL3Api.hpp"
+  },
+  {
+    "canonical": "modules/launcher/WindowSDL3/include/Interface/tye/window/WindowSnapshotApi.hpp",
+    "owner": "WindowSDL3",
+    "category": "Interface",
+    "old": "tye/window/WindowSnapshotApi.hpp",
+    "include": "WindowSDL3/include/Interface/tye/window/WindowSnapshotApi.hpp"
+  },
+  {
+    "canonical": "modules/launcher/WindowSDL3/include/Interface/tye/window/WindowPointerApi.hpp",
+    "owner": "WindowSDL3",
+    "category": "Interface",
+    "old": "tye/window/WindowPointerApi.hpp",
+    "include": "WindowSDL3/include/Interface/tye/window/WindowPointerApi.hpp"
+  },
+  {
+    "canonical": "modules/launcher/WindowSDL3/include/Interface/tye/window/WindowUiHostApi.hpp",
+    "owner": "WindowSDL3",
+    "category": "Interface",
+    "old": "tye/window/WindowUiHostApi.hpp",
+    "include": "WindowSDL3/include/Interface/tye/window/WindowUiHostApi.hpp"
+  },
+  {
+    "canonical": "modules/ordinary/Input/include/Interface/tye/input/InputControlApi.hpp",
+    "owner": "Input",
+    "category": "Interface",
+    "old": "tye/input/InputControlApi.hpp",
+    "include": "Input/include/Interface/tye/input/InputControlApi.hpp"
+  },
+  {
+    "canonical": "modules/ordinary/Particles/include/Interface/tye/particles/ParticlesControlApi.hpp",
+    "owner": "Particles",
+    "category": "Interface",
+    "old": "tye/particles/ParticlesControlApi.hpp",
+    "include": "Particles/include/Interface/tye/particles/ParticlesControlApi.hpp"
+  },
+  {
+    "canonical": "packages/SceneDocument/Runtime/SceneDocument/include/Interface/tye/scene_document/SceneDocumentControlApi.hpp",
+    "owner": "SceneDocument",
+    "category": "Interface",
+    "old": "tye/scene_document/SceneDocumentControlApi.hpp",
+    "include": "SceneDocument/include/Interface/tye/scene_document/SceneDocumentControlApi.hpp"
+  },
+  {
+    "canonical": "packages/SceneDocument/Runtime/SceneDocument/include/Support/tye/scene_document/ContentDocument.hpp",
+    "owner": "SceneDocument",
+    "category": "Support",
+    "old": "tye/scene_document/ContentDocument.hpp",
+    "include": "SceneDocument/include/Support/tye/scene_document/ContentDocument.hpp"
+  },
+  {
+    "canonical": "packages/SceneDocument/Runtime/SceneDocument/include/Support/tye/scene_document/ContentJson.hpp",
+    "owner": "SceneDocument",
+    "category": "Support",
+    "old": "tye/scene_document/ContentJson.hpp",
+    "include": "SceneDocument/include/Support/tye/scene_document/ContentJson.hpp"
+  },
+  {
+    "canonical": "packages/SceneDocument/Runtime/SceneDocument/include/Support/tye/scene_document/ContentOverrides.hpp",
+    "owner": "SceneDocument",
+    "category": "Support",
+    "old": "tye/scene_document/ContentOverrides.hpp",
+    "include": "SceneDocument/include/Support/tye/scene_document/ContentOverrides.hpp"
+  },
+  {
+    "canonical": "packages/SceneContent/Runtime/SceneContent/include/Interface/tye/scene_content/ContentResourcePrepareApi.hpp",
+    "owner": "SceneContent",
+    "category": "Interface",
+    "old": "tye/scene_content/ContentResourcePrepareApi.hpp",
+    "include": "SceneContent/include/Interface/tye/scene_content/ContentResourcePrepareApi.hpp"
+  },
+  {
+    "canonical": "packages/SceneContent/Runtime/SceneContent/include/Interface/tye/scene_content/ContentValidationApi.hpp",
+    "owner": "SceneContent",
+    "category": "Interface",
+    "old": "tye/scene_content/ContentValidationApi.hpp",
+    "include": "SceneContent/include/Interface/tye/scene_content/ContentValidationApi.hpp"
+  },
+  {
+    "canonical": "packages/SceneContent/Runtime/SceneContent/include/Support/tye/scene_content/ContentValidation.hpp",
+    "owner": "SceneContent",
+    "category": "Support",
+    "old": "tye/scene_content/ContentValidation.hpp",
+    "include": "SceneContent/include/Support/tye/scene_content/ContentValidation.hpp"
+  },
+  {
+    "canonical": "packages/SceneContent/Runtime/SceneContent/include/Support/tye/scene_content/SceneRuntime.hpp",
+    "owner": "SceneContent",
+    "category": "Support",
+    "old": "tye/scene_content/SceneRuntime.hpp",
+    "include": "SceneContent/include/Support/tye/scene_content/SceneRuntime.hpp"
+  },
+  {
+    "canonical": "packages/SceneContent/Runtime/SceneContent/include/Support/tye/scene_content/ComponentAdapter.hpp",
+    "owner": "SceneContent",
+    "category": "Support",
+    "old": "tye/scene_content/ComponentAdapter.hpp",
+    "include": "SceneContent/include/Support/tye/scene_content/ComponentAdapter.hpp"
+  },
+  {
+    "canonical": "packages/SceneContent/Runtime/SceneContent/include/Support/tye/scene_content/ScriptAdapter.hpp",
+    "owner": "SceneContent",
+    "category": "Support",
+    "old": "tye/scene_content/ScriptAdapter.hpp",
+    "include": "SceneContent/include/Support/tye/scene_content/ScriptAdapter.hpp"
+  },
+  {
+    "canonical": "packages/SceneContent/Runtime/SceneContent/include/Support/tye/scene_content/DomainParticipants.hpp",
+    "owner": "SceneContent",
+    "category": "Support",
+    "old": "tye/scene_content/DomainParticipants.hpp",
+    "include": "SceneContent/include/Support/tye/scene_content/DomainParticipants.hpp"
+  },
+  {
+    "canonical": "packages/SceneContent/Runtime/SceneContent/include/Support/tye/scene_content/ContentFiles.hpp",
+    "owner": "SceneContent",
+    "category": "Support",
+    "old": "tye/scene_content/ContentFiles.hpp",
+    "include": "SceneContent/include/Support/tye/scene_content/ContentFiles.hpp"
+  },
+  {
+    "canonical": "packages/SceneContent/Runtime/SceneContent/include/Support/tye/scene_content/ContentEditorModel.hpp",
+    "owner": "SceneContent",
+    "category": "Support",
+    "old": "tye/scene_content/ContentEditorModel.hpp",
+    "include": "SceneContent/include/Support/tye/scene_content/ContentEditorModel.hpp"
+  },
+  {
+    "canonical": "packages/SceneContent/Runtime/SceneContent/include/Support/tye/scene_content/ContentEditorCommand.hpp",
+    "owner": "SceneContent",
+    "category": "Support",
+    "old": "tye/scene_content/ContentEditorCommand.hpp",
+    "include": "SceneContent/include/Support/tye/scene_content/ContentEditorCommand.hpp"
+  },
+  {
+    "canonical": "packages/SceneContent/Runtime/SceneContent/include/Support/tye/scene_content/ContentInstancePanel.hpp",
+    "owner": "SceneContent",
+    "category": "Support",
+    "old": "tye/scene_content/ContentInstancePanel.hpp",
+    "include": "SceneContent/include/Support/tye/scene_content/ContentInstancePanel.hpp"
+  },
+  {
+    "canonical": "packages/SceneContent/Runtime/SceneContent/include/Support/tye/scene_content/ContentSessionState.hpp",
+    "owner": "SceneContent",
+    "category": "Support",
+    "old": "tye/scene_content/ContentSessionState.hpp",
+    "include": "SceneContent/include/Support/tye/scene_content/ContentSessionState.hpp"
+  },
+  {
+    "canonical": "packages/SceneContent/Runtime/SceneContent/include/Support/tye/scene_content/ContentEditHistory.hpp",
+    "owner": "SceneContent",
+    "category": "Support",
+    "old": "tye/scene_content/ContentEditHistory.hpp",
+    "include": "SceneContent/include/Support/tye/scene_content/ContentEditHistory.hpp"
+  },
+  {
+    "canonical": "packages/SceneContent/Runtime/SceneContent/include/Support/tye/scene_content/WorldContent.hpp",
+    "owner": "SceneContent",
+    "category": "Support",
+    "old": "tye/scene_content/WorldContent.hpp",
+    "include": "SceneContent/include/Support/tye/scene_content/WorldContent.hpp"
+  },
+  {
+    "canonical": "packages/SceneDocument/Runtime/SceneDocument/include/Interface/tye/scene_document/ContentResourceView.hpp",
+    "owner": "SceneDocument",
+    "category": "Interface",
+    "old": "tye/scene_document/ContentResourceView.hpp",
+    "include": "SceneDocument/include/Interface/tye/scene_document/ContentResourceView.hpp"
+  },
+  {
+    "canonical": "packages/SceneContent/Runtime/SceneContent/include/Support/tye/scene_content/ContentResourceBinding.hpp",
+    "owner": "SceneContent",
+    "category": "Support",
+    "old": "tye/scene_content/ContentResourceBinding.hpp",
+    "include": "SceneContent/include/Support/tye/scene_content/ContentResourceBinding.hpp"
+  },
+  {
+    "canonical": "packages/SceneContent/Runtime/SceneContent/include/Interface/tye/scene_content/SceneContentControlApi.hpp",
+    "owner": "SceneContent",
+    "category": "Interface",
+    "old": "tye/scene_content/SceneContentControlApi.hpp",
+    "include": "SceneContent/include/Interface/tye/scene_content/SceneContentControlApi.hpp"
+  },
+  {
+    "canonical": "packages/SceneContent/Runtime/SceneContent/include/Support/tye/scene_content/WorldContentSession.hpp",
+    "owner": "SceneContent",
+    "category": "Support",
+    "old": "tye/scene_content/WorldContentSession.hpp",
+    "include": "SceneContent/include/Support/tye/scene_content/WorldContentSession.hpp"
+  },
+  {
+    "canonical": "packages/SceneContent/Runtime/SceneContent/include/Support/tye/scene_content/SourceAuthoring.hpp",
+    "owner": "SceneContent",
+    "category": "Support",
+    "old": "tye/scene_content/SourceAuthoring.hpp",
+    "include": "SceneContent/include/Support/tye/scene_content/SourceAuthoring.hpp"
+  },
+  {
+    "canonical": "packages/SceneContent/Runtime/SceneContent/include/Interface/tye/scene_content/ContentPublishApi.hpp",
+    "owner": "SceneContent",
+    "category": "Interface",
+    "old": "tye/scene_content/ContentPublishApi.hpp",
+    "include": "SceneContent/include/Interface/tye/scene_content/ContentPublishApi.hpp"
+  },
+  {
+    "canonical": "packages/SceneContent/Runtime/SceneContent/include/Support/tye/scene_content/ContentSource.hpp",
+    "owner": "SceneContent",
+    "category": "Support",
+    "old": "tye/scene_content/ContentSource.hpp",
+    "include": "SceneContent/include/Support/tye/scene_content/ContentSource.hpp"
+  },
+  {
+    "canonical": "modules/ordinary/Physics/include/Interface/tye/physics/PhysicsControlApi.hpp",
+    "owner": "Physics",
+    "category": "Interface",
+    "old": "tye/physics/PhysicsControlApi.hpp",
+    "include": "Physics/include/Interface/tye/physics/PhysicsControlApi.hpp"
+  },
+  {
+    "canonical": "modules/ordinary/Audio/include/Interface/tye/audio/AudioControlApi.hpp",
+    "owner": "Audio",
+    "category": "Interface",
+    "old": "tye/audio/AudioControlApi.hpp",
+    "include": "Audio/include/Interface/tye/audio/AudioControlApi.hpp"
+  },
+  {
+    "canonical": "packages/Wav/Runtime/WAV/include/Data/tye/wav/PcmData.hpp",
+    "owner": "WAV",
+    "category": "Data",
+    "old": "tye/wav/PcmData.hpp",
+    "include": "WAV/include/Data/tye/wav/PcmData.hpp"
+  },
+  {
+    "canonical": "packages/Wav/Runtime/WAV/include/Support/tye/wav/PcmDataCatalog.hpp",
+    "owner": "WAV",
+    "category": "Support",
+    "old": "tye/wav/PcmDataCatalog.hpp",
+    "include": "WAV/include/Support/tye/wav/PcmDataCatalog.hpp"
+  },
+  {
+    "canonical": "modules/ordinary/Ui/include/Interface/tye/ui/GameUiControlApi.hpp",
+    "owner": "Ui", "category": "Interface",
+    "old": "tye/ui/GameUiControlApi.hpp",
+    "include": "Ui/include/Interface/tye/ui/GameUiControlApi.hpp"
+  },
+  {
+    "canonical": "modules/core/Render/include/Interface/tye/render/UiDrawData.hpp",
+    "owner": "Render", "category": "Interface",
+    "old": "tye/render/UiDrawData.hpp",
+    "include": "Render/include/Interface/tye/render/UiDrawData.hpp"
+  },
+  {
+    "canonical": "modules/ordinary/Ui/include/Interface/tye/ui/UiControlApi.hpp",
+    "owner": "Ui",
+    "category": "Interface",
+    "old": "tye/ui/UiControlApi.hpp",
+    "include": "Ui/include/Interface/tye/ui/UiControlApi.hpp"
+  },
+  {
+    "canonical": "modules/ordinary/Editor/include/Interface/tye/editor/EditorPlaybackHostApi.hpp",
+    "owner": "Editor",
+    "category": "Interface",
+    "old": "tye/editor/EditorPlaybackHostApi.hpp",
+    "include": "Editor/include/Interface/tye/editor/EditorPlaybackHostApi.hpp"
+  },
+  {
+    "canonical": "modules/ordinary/Editor/include/Interface/tye/editor/EditorProjectAuthorApi.hpp",
+    "owner": "Editor",
+    "category": "Interface",
+    "old": "tye/editor/EditorProjectAuthorApi.hpp",
+    "include": "Editor/include/Interface/tye/editor/EditorProjectAuthorApi.hpp"
+  },
+  {
+    "canonical": "modules/ordinary/Editor/include/Interface/tye/editor/EditorControlApi.hpp",
+    "owner": "Editor",
+    "category": "Interface",
+    "old": "tye/editor/EditorControlApi.hpp",
+    "include": "Editor/include/Interface/tye/editor/EditorControlApi.hpp"
+  },
+  {
+    "canonical": "modules/ordinary/Editor/include/Interface/tye/editor/EditorDirectoryPanelApi.hpp",
+    "owner": "Editor",
+    "category": "Interface",
+    "old": "tye/editor/EditorDirectoryPanelApi.hpp",
+    "include": "Editor/include/Interface/tye/editor/EditorDirectoryPanelApi.hpp"
+  },
+  {
+    "canonical": "modules/ordinary/Editor/include/Interface/tye/editor/EditorConsolePanelApi.hpp",
+    "owner": "Editor",
+    "category": "Interface",
+    "old": "tye/editor/EditorConsolePanelApi.hpp",
+    "include": "Editor/include/Interface/tye/editor/EditorConsolePanelApi.hpp"
+  },
+  {
+    "canonical": "modules/ordinary/Editor/include/Interface/tye/editor/EditorProjectBuildPanelApi.hpp",
+    "owner": "Editor",
+    "category": "Interface",
+    "old": "tye/editor/EditorProjectBuildPanelApi.hpp",
+    "include": "Editor/include/Interface/tye/editor/EditorProjectBuildPanelApi.hpp"
+  },
+  {
+    "canonical": "modules/ordinary/Editor/include/Interface/tye/editor/EditorUiFrameApi.hpp",
+    "owner": "Editor",
+    "category": "Interface",
+    "old": "tye/editor/EditorUiFrameApi.hpp",
+    "include": "Editor/include/Interface/tye/editor/EditorUiFrameApi.hpp"
+  },
+  {
+    "canonical": "modules/ordinary/Editor/include/Interface/tye/editor/EditorSimulationApi.hpp",
+    "owner": "Editor",
+    "category": "Interface",
+    "old": "tye/editor/EditorSimulationApi.hpp",
+    "include": "Editor/include/Interface/tye/editor/EditorSimulationApi.hpp"
+  },
+  {
+    "canonical": "modules/ordinary/Editor/include/Support/tye/editor/PropertyControls.hpp",
+    "owner": "Editor",
+    "category": "Support",
+    "old": "tye/editor/PropertyControls.hpp",
+    "include": "Editor/include/Support/tye/editor/PropertyControls.hpp"
+  },
+  {
+    "canonical": "modules/ordinary/Editor/include/Support/tye/editor/EditorValue.hpp",
+    "owner": "Editor",
+    "category": "Support",
+    "old": "tye/editor/EditorValue.hpp",
+    "include": "Editor/include/Support/tye/editor/EditorValue.hpp"
+  },
+  {
+    "canonical": "modules/ordinary/Editor/include/Support/tye/editor/EditorPanel.hpp",
+    "owner": "Editor",
+    "category": "Support",
+    "old": "tye/editor/EditorPanel.hpp",
+    "include": "Editor/include/Support/tye/editor/EditorPanel.hpp"
+  },
+  {
+    "canonical": "modules/ordinary/Editor/include/Support/tye/editor/EditorScript.hpp",
+    "owner": "Editor",
+    "category": "Support",
+    "old": "tye/editor/EditorScript.hpp",
+    "include": "Editor/include/Support/tye/editor/EditorScript.hpp"
+  },
+  {
+    "canonical": "modules/ordinary/Editor/include/Support/tye/editor/EditorWindow.hpp",
+    "owner": "Editor",
+    "category": "Support",
+    "old": "tye/editor/EditorWindow.hpp",
+    "include": "Editor/include/Support/tye/editor/EditorWindow.hpp"
+  },
+  {
+    "canonical": "modules/ordinary/Editor/include/Support/tye/editor/LiveViewportState.hpp",
+    "owner": "Editor",
+    "category": "Support",
+    "old": "tye/editor/LiveViewportState.hpp",
+    "include": "Editor/include/Support/tye/editor/LiveViewportState.hpp"
+  },
+  {
+    "canonical": "modules/core/Render/include/Interface/tye/render/CameraTypes.hpp",
+    "owner": "Render",
+    "category": "Interface",
+    "old": "tye/render/CameraTypes.hpp",
+    "include": "Render/include/Interface/tye/render/CameraTypes.hpp"
+  },
+  {
+    "canonical": "modules/core/Render/include/Data/tye/render/Lighting.hpp",
+    "owner": "Render",
+    "category": "Data",
+    "old": "tye/render/Lighting.hpp",
+    "include": "Render/include/Data/tye/render/Lighting.hpp"
+  },
+  {
+    "canonical": "modules/core/Render/include/Interface/tye/render/RenderControlApi.hpp",
+    "owner": "Render",
+    "category": "Interface",
+    "old": "tye/render/RenderControlApi.hpp",
+    "include": "Render/include/Interface/tye/render/RenderControlApi.hpp"
+  },
+  {
+    "canonical": "modules/core/Render/include/Interface/tye/render/RenderSourceAuthorApi.hpp",
+    "owner": "Render",
+    "category": "Interface",
+    "old": "tye/render/RenderSourceAuthorApi.hpp",
+    "include": "Render/include/Interface/tye/render/RenderSourceAuthorApi.hpp"
+  },
+  {
+    "canonical": "modules/core/Render/include/Interface/tye/render/GpuGraph.hpp",
+    "owner": "Render", "category": "Interface",
+    "old": "tye/render/GpuGraph.hpp",
+    "include": "Render/include/Interface/tye/render/GpuGraph.hpp"
+  },
+  {
+    "canonical": "modules/core/Render/include/Support/tye/render/ForwardGraph.hpp",
+    "owner": "Render", "category": "Support",
+    "old": "tye/render/ForwardGraph.hpp",
+    "include": "Render/include/Support/tye/render/ForwardGraph.hpp"
+  },
+  {
+    "canonical": "modules/core/Render/include/Interface/tye/render/RenderDispatchApi.hpp",
+    "owner": "Render",
+    "category": "Interface",
+    "old": "tye/render/RenderDispatchApi.hpp",
+    "include": "Render/include/Interface/tye/render/RenderDispatchApi.hpp"
+  },
+  {
+    "canonical": "modules/core/Render/include/Interface/tye/render/RenderScene.hpp",
+    "owner": "Render",
+    "category": "Interface",
+    "old": "tye/render/RenderScene.hpp",
+    "include": "Render/include/Interface/tye/render/RenderScene.hpp"
+  },
+  {
+    "canonical": "modules/core/Render/include/Support/tye/render/CameraMath.hpp",
+    "owner": "Render",
+    "category": "Support",
+    "old": "tye/render/CameraMath.hpp",
+    "include": "Render/include/Support/tye/render/CameraMath.hpp"
+  },
+  {
+    "canonical": "packages/EcsScript/Runtime/EcsScript/include/Interface/tye/ecs_script/EcsScriptApi.h",
+    "owner": "EcsScript",
+    "category": "Interface",
+    "old": "tye/ecs_script/EcsScriptApi.h",
+    "include": "EcsScript/include/Interface/tye/ecs_script/EcsScriptApi.h"
+  },
+  {
+    "canonical": "packages/EcsScript/Runtime/EcsScript/include/Interface/tye/ecs_script/EcsScriptAuthoringApi.h",
+    "owner": "EcsScript",
+    "category": "Interface",
+    "old": "tye/ecs_script/EcsScriptAuthoringApi.h",
+    "include": "EcsScript/include/Interface/tye/ecs_script/EcsScriptAuthoringApi.h"
+  },
+  {
+    "canonical": "packages/EcsScript/Runtime/EcsScript/include/Interface/tye/ecs_script/EcsScriptControlApi.hpp",
+    "owner": "EcsScript",
+    "category": "Interface",
+    "old": "tye/ecs_script/EcsScriptControlApi.hpp",
+    "include": "EcsScript/include/Interface/tye/ecs_script/EcsScriptControlApi.hpp"
+  },
+  {
+    "canonical": "modules/ordinary/Transform/include/Interface/tye/transform/TransformApi.h",
+    "owner": "Transform",
+    "category": "Interface",
+    "old": "tye/transform/TransformApi.h",
+    "include": "Transform/include/Interface/tye/transform/TransformApi.h"
+  },
+  {
+    "canonical": "modules/ordinary/Transform/include/Interface/tye/transform/TransformAuthoringApi.h",
+    "owner": "Transform",
+    "category": "Interface",
+    "old": "tye/transform/TransformAuthoringApi.h",
+    "include": "Transform/include/Interface/tye/transform/TransformAuthoringApi.h"
+  },
+  {
+    "canonical": "modules/ordinary/Transform/include/Interface/tye/transform/TransformControlApi.hpp",
+    "owner": "Transform",
+    "category": "Interface",
+    "old": "tye/transform/TransformControlApi.hpp",
+    "include": "Transform/include/Interface/tye/transform/TransformControlApi.hpp"
+  },
+  {
+    "canonical": "packages/Math/Runtime/Math/include/Support/tye/math/Geometry.hpp",
+    "owner": "Math",
+    "category": "Support",
+    "old": "tye/math/Geometry.hpp",
+    "include": "Math/include/Support/tye/math/Geometry.hpp"
+  },
+  {
+    "canonical": "packages/Math/Runtime/Math/include/Support/tye/math/Math.hpp",
+    "owner": "Math",
+    "category": "Support",
+    "old": "tye/math/Math.hpp",
+    "include": "Math/include/Support/tye/math/Math.hpp"
+  },
+  {
+    "canonical": "packages/Math/Runtime/Math/include/Support/tye/math/Matrix.hpp",
+    "owner": "Math",
+    "category": "Support",
+    "old": "tye/math/Matrix.hpp",
+    "include": "Math/include/Support/tye/math/Matrix.hpp"
+  },
+  {
+    "canonical": "packages/Math/Runtime/Math/include/Support/tye/math/Models.hpp",
+    "owner": "Math",
+    "category": "Support",
+    "old": "tye/math/Models.hpp",
+    "include": "Math/include/Support/tye/math/Models.hpp"
+  },
+  {
+    "canonical": "packages/Math/Runtime/Math/include/Support/tye/math/Quaternion.hpp",
+    "owner": "Math",
+    "category": "Support",
+    "old": "tye/math/Quaternion.hpp",
+    "include": "Math/include/Support/tye/math/Quaternion.hpp"
+  },
+  {
+    "canonical": "packages/Math/Runtime/Math/include/Support/tye/math/Vector.hpp",
+    "owner": "Math",
+    "category": "Support",
+    "old": "tye/math/Vector.hpp",
+    "include": "Math/include/Support/tye/math/Vector.hpp"
+  },
+  {
+    "canonical": "engine/sdk/ModuleSdk/include/Interface/tye/common/WorkCApi.h",
+    "owner": "ModuleSdk",
+    "category": "Interface",
+    "old": "tye/common/WorkCApi.h",
+    "include": "ModuleSdk/include/Interface/tye/common/WorkCApi.h"
+  },
+  {
+    "canonical": "engine/sdk/ModuleSdk/include/Interface/tye/diagnostic/DiagnosticHostApi.hpp",
+    "owner": "ModuleSdk",
+    "category": "Interface",
+    "old": "tye/diagnostic/DiagnosticHostApi.hpp",
+    "include": "ModuleSdk/include/Interface/tye/diagnostic/DiagnosticHostApi.hpp"
+  },
+  {
+    "canonical": "engine/sdk/ModuleSdk/include/Interface/tye/module/HostExitIntentApi.hpp",
+    "owner": "ModuleSdk",
+    "category": "Interface",
+    "old": "tye/module/HostExitIntentApi.hpp",
+    "include": "ModuleSdk/include/Interface/tye/module/HostExitIntentApi.hpp"
+  },
+  {
+    "canonical": "engine/sdk/ModuleSdk/include/Support/tye/common/CheckedIdentity.hpp",
+    "owner": "ModuleSdk",
+    "category": "Support",
+    "old": "tye/common/CheckedIdentity.hpp",
+    "include": "ModuleSdk/include/Support/tye/common/CheckedIdentity.hpp"
+  },
+  {
+    "canonical": "engine/sdk/ModuleSdk/include/Support/tye/common/CommandId.hpp",
+    "owner": "ModuleSdk",
+    "category": "Support",
+    "old": "tye/common/CommandId.hpp",
+    "include": "ModuleSdk/include/Support/tye/common/CommandId.hpp"
+  },
+  {
+    "canonical": "engine/sdk/ModuleSdk/include/Support/tye/common/Handle.hpp",
+    "owner": "ModuleSdk",
+    "category": "Support",
+    "old": "tye/common/Handle.hpp",
+    "include": "ModuleSdk/include/Support/tye/common/Handle.hpp"
+  },
+  {
+    "canonical": "engine/sdk/ModuleSdk/include/Support/tye/common/JsonInput.hpp",
+    "owner": "ModuleSdk",
+    "category": "Support",
+    "old": "tye/common/JsonInput.hpp",
+    "include": "ModuleSdk/include/Support/tye/common/JsonInput.hpp"
+  },
+  {
+    "canonical": "engine/sdk/ModuleSdk/include/Support/tye/common/JsonValue.hpp",
+    "owner": "ModuleSdk",
+    "category": "Support",
+    "old": "tye/common/JsonValue.hpp",
+    "include": "ModuleSdk/include/Support/tye/common/JsonValue.hpp"
+  },
+  {
+    "canonical": "engine/sdk/ModuleSdk/include/Support/tye/common/JsonString.hpp",
+    "owner": "ModuleSdk",
+    "category": "Support",
+    "old": "tye/common/JsonString.hpp",
+    "include": "ModuleSdk/include/Support/tye/common/JsonString.hpp"
+  },
+  {
+    "canonical": "engine/sdk/ModuleSdk/include/Support/tye/common/PathContract.hpp",
+    "owner": "ModuleSdk",
+    "category": "Support",
+    "old": "tye/common/PathContract.hpp",
+    "include": "ModuleSdk/include/Support/tye/common/PathContract.hpp"
+  },
+  {
+    "canonical": "engine/sdk/ModuleSdk/include/Support/tye/common/ReadOnlyHandle.hpp",
+    "owner": "ModuleSdk",
+    "category": "Support",
+    "old": "tye/common/ReadOnlyHandle.hpp",
+    "include": "ModuleSdk/include/Support/tye/common/ReadOnlyHandle.hpp"
+  },
+  {
+    "canonical": "engine/sdk/ModuleSdk/include/Support/tye/common/Result.hpp",
+    "owner": "ModuleSdk",
+    "category": "Support",
+    "old": "tye/common/Result.hpp",
+    "include": "ModuleSdk/include/Support/tye/common/Result.hpp"
+  },
+  {
+    "canonical": "engine/sdk/ModuleSdk/include/Support/tye/common/Severity.hpp",
+    "owner": "ModuleSdk",
+    "category": "Support",
+    "old": "tye/common/Severity.hpp",
+    "include": "ModuleSdk/include/Support/tye/common/Severity.hpp"
+  },
+  {
+    "canonical": "engine/sdk/ModuleSdk/include/Support/tye/common/TypeId.hpp",
+    "owner": "ModuleSdk",
+    "category": "Support",
+    "old": "tye/common/TypeId.hpp",
+    "include": "ModuleSdk/include/Support/tye/common/TypeId.hpp"
+  },
+  {
+    "canonical": "engine/sdk/ModuleSdk/include/Support/tye/module/ClientRetirementToken.hpp",
+    "owner": "ModuleSdk",
+    "category": "Support",
+    "old": "tye/module/ClientRetirementToken.hpp",
+    "include": "ModuleSdk/include/Support/tye/module/ClientRetirementToken.hpp"
+  },
+  {
+    "canonical": "engine/source/Bootstrapper/include/coreOnly/tye/bootstrapper/Bootstrapper.hpp",
+    "owner": "Bootstrapper",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/bootstrapper/Bootstrapper.hpp",
+    "include": "Bootstrapper/include/coreOnly/tye/bootstrapper/Bootstrapper.hpp"
+  },
+  {
+    "canonical": "engine/source/Bootstrapper/include/coreOnly/tye/bootstrapper/ProcessServiceTestHooks.hpp",
+    "owner": "Bootstrapper",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/bootstrapper/ProcessServiceTestHooks.hpp",
+    "include": "Bootstrapper/include/coreOnly/tye/bootstrapper/ProcessServiceTestHooks.hpp"
+  },
+  {
+    "canonical": "engine/source/Bootstrapper/include/coreOnly/tye/bootstrapper/ProcessTypes.hpp",
+    "owner": "Bootstrapper",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/bootstrapper/ProcessTypes.hpp",
+    "include": "Bootstrapper/include/coreOnly/tye/bootstrapper/ProcessTypes.hpp"
+  },
+  {
+    "canonical": "engine/source/Bootstrapper/include/coreOnly/tye/bootstrapper/RetainedHostRootTestHooks.hpp",
+    "owner": "Bootstrapper",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/bootstrapper/RetainedHostRootTestHooks.hpp",
+    "include": "Bootstrapper/include/coreOnly/tye/bootstrapper/RetainedHostRootTestHooks.hpp"
+  },
+  {
+    "canonical": "engine/source/Bootstrapper/include/coreOnly/tye/bootstrapper/StartMethodApi.hpp",
+    "owner": "Bootstrapper",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/bootstrapper/StartMethodApi.hpp",
+    "include": "Bootstrapper/include/coreOnly/tye/bootstrapper/StartMethodApi.hpp"
+  },
+  {
+    "canonical": "engine/source/Executor/include/coreOnly/tye/execution/AsyncCAbiHostBridge.hpp",
+    "owner": "Executor",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/execution/AsyncCAbiHostBridge.hpp",
+    "include": "Executor/include/coreOnly/tye/execution/AsyncCAbiHostBridge.hpp"
+  },
+  {
+    "canonical": "engine/source/Executor/include/coreOnly/tye/execution/AsyncRuntimeTypes.hpp",
+    "owner": "Executor",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/execution/AsyncRuntimeTypes.hpp",
+    "include": "Executor/include/coreOnly/tye/execution/AsyncRuntimeTypes.hpp"
+  },
+  {
+    "canonical": "engine/source/Executor/include/coreOnly/tye/execution/AsyncTaskGroupTypes.hpp",
+    "owner": "Executor",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/execution/AsyncTaskGroupTypes.hpp",
+    "include": "Executor/include/coreOnly/tye/execution/AsyncTaskGroupTypes.hpp"
+  },
+  {
+    "canonical": "engine/source/Executor/include/coreOnly/tye/execution/CommandAccessGrantSet.hpp",
+    "owner": "Executor",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/execution/CommandAccessGrantSet.hpp",
+    "include": "Executor/include/coreOnly/tye/execution/CommandAccessGrantSet.hpp"
+  },
+  {
+    "canonical": "engine/source/Executor/include/coreOnly/tye/execution/LocationDirectory.hpp",
+    "owner": "Executor",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/execution/LocationDirectory.hpp",
+    "include": "Executor/include/coreOnly/tye/execution/LocationDirectory.hpp"
+  },
+  {
+    "canonical": "engine/source/Executor/include/coreOnly/tye/execution/CommandPlacementGrant.hpp",
+    "owner": "Executor",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/execution/CommandPlacementGrant.hpp",
+    "include": "Executor/include/coreOnly/tye/execution/CommandPlacementGrant.hpp"
+  },
+  {
+    "canonical": "engine/source/Executor/include/coreOnly/tye/execution/ThreadLifetimeIdentity.hpp",
+    "owner": "Executor",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/execution/ThreadLifetimeIdentity.hpp",
+    "include": "Executor/include/coreOnly/tye/execution/ThreadLifetimeIdentity.hpp"
+  },
+  {
+    "canonical": "engine/source/Executor/include/coreOnly/tye/execution/LocationHostAdapter.hpp",
+    "owner": "Executor",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/execution/LocationHostAdapter.hpp",
+    "include": "Executor/include/coreOnly/tye/execution/LocationHostAdapter.hpp"
+  },
+  {
+    "canonical": "engine/source/Executor/include/coreOnly/tye/execution/CommandRunContextHostAccess.hpp",
+    "owner": "Executor",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/execution/CommandRunContextHostAccess.hpp",
+    "include": "Executor/include/coreOnly/tye/execution/CommandRunContextHostAccess.hpp"
+  },
+  {
+    "canonical": "engine/source/Executor/include/coreOnly/tye/execution/ExecutionPlan.hpp",
+    "owner": "Executor",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/execution/ExecutionPlan.hpp",
+    "include": "Executor/include/coreOnly/tye/execution/ExecutionPlan.hpp"
+  },
+  {
+    "canonical": "engine/source/Executor/include/coreOnly/tye/execution/ExecutionReport.hpp",
+    "owner": "Executor",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/execution/ExecutionReport.hpp",
+    "include": "Executor/include/coreOnly/tye/execution/ExecutionReport.hpp"
+  },
+  {
+    "canonical": "engine/source/Executor/include/coreOnly/tye/execution/RuntimePlan.hpp",
+    "owner": "Executor",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/execution/RuntimePlan.hpp",
+    "include": "Executor/include/coreOnly/tye/execution/RuntimePlan.hpp"
+  },
+  {
+    "canonical": "engine/source/Executor/include/coreOnly/tye/executor/ActiveExecutionSet.hpp",
+    "owner": "Executor",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/executor/ActiveExecutionSet.hpp",
+    "include": "Executor/include/coreOnly/tye/executor/ActiveExecutionSet.hpp"
+  },
+  {
+    "canonical": "engine/source/Executor/include/coreOnly/tye/executor/AsyncAdmissionLedger.hpp",
+    "owner": "Executor",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/executor/AsyncAdmissionLedger.hpp",
+    "include": "Executor/include/coreOnly/tye/executor/AsyncAdmissionLedger.hpp"
+  },
+  {
+    "canonical": "engine/source/Executor/include/coreOnly/tye/executor/AsyncAdmissionLedgerTestHooks.hpp",
+    "owner": "Executor",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/executor/AsyncAdmissionLedgerTestHooks.hpp",
+    "include": "Executor/include/coreOnly/tye/executor/AsyncAdmissionLedgerTestHooks.hpp"
+  },
+  {
+    "canonical": "engine/source/Executor/include/coreOnly/tye/executor/AsyncCAbiValidation.hpp",
+    "owner": "Executor",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/executor/AsyncCAbiValidation.hpp",
+    "include": "Executor/include/coreOnly/tye/executor/AsyncCAbiValidation.hpp"
+  },
+  {
+    "canonical": "engine/source/Executor/include/coreOnly/tye/executor/AsyncCommandContext.hpp",
+    "owner": "Executor",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/executor/AsyncCommandContext.hpp",
+    "include": "Executor/include/coreOnly/tye/executor/AsyncCommandContext.hpp"
+  },
+  {
+    "canonical": "engine/source/Executor/include/coreOnly/tye/executor/AsyncCommandContextTestHooks.hpp",
+    "owner": "Executor",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/executor/AsyncCommandContextTestHooks.hpp",
+    "include": "Executor/include/coreOnly/tye/executor/AsyncCommandContextTestHooks.hpp"
+  },
+  {
+    "canonical": "engine/source/Executor/include/coreOnly/tye/executor/AsyncExecutionRuntime.hpp",
+    "owner": "Executor",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/executor/AsyncExecutionRuntime.hpp",
+    "include": "Executor/include/coreOnly/tye/executor/AsyncExecutionRuntime.hpp"
+  },
+  {
+    "canonical": "engine/source/Executor/include/coreOnly/tye/executor/GraphCompileTestHooks.hpp",
+    "owner": "Executor",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/executor/GraphCompileTestHooks.hpp",
+    "include": "Executor/include/coreOnly/tye/executor/GraphCompileTestHooks.hpp"
+  },
+  {
+    "canonical": "engine/source/Executor/include/coreOnly/tye/executor/AsyncExecutionRuntimeTestHooks.hpp",
+    "owner": "Executor",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/executor/AsyncExecutionRuntimeTestHooks.hpp",
+    "include": "Executor/include/coreOnly/tye/executor/AsyncExecutionRuntimeTestHooks.hpp"
+  },
+  {
+    "canonical": "engine/source/Executor/include/coreOnly/tye/executor/AsyncHostExtensionRegistry.hpp",
+    "owner": "Executor",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/executor/AsyncHostExtensionRegistry.hpp",
+    "include": "Executor/include/coreOnly/tye/executor/AsyncHostExtensionRegistry.hpp"
+  },
+  {
+    "canonical": "engine/source/Executor/include/coreOnly/tye/executor/AsyncTaskGroupRuntime.hpp",
+    "owner": "Executor",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/executor/AsyncTaskGroupRuntime.hpp",
+    "include": "Executor/include/coreOnly/tye/executor/AsyncTaskGroupRuntime.hpp"
+  },
+  {
+    "canonical": "engine/source/Executor/include/coreOnly/tye/executor/AsyncTaskGroupRuntimeTestHooks.hpp",
+    "owner": "Executor",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/executor/AsyncTaskGroupRuntimeTestHooks.hpp",
+    "include": "Executor/include/coreOnly/tye/executor/AsyncTaskGroupRuntimeTestHooks.hpp"
+  },
+  {
+    "canonical": "engine/source/Executor/include/coreOnly/tye/executor/CompiledExecutionGraph.hpp",
+    "owner": "Executor",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/executor/CompiledExecutionGraph.hpp",
+    "include": "Executor/include/coreOnly/tye/executor/CompiledExecutionGraph.hpp"
+  },
+  {
+    "canonical": "engine/source/Executor/include/coreOnly/tye/executor/CompiledExecutionPartition.hpp",
+    "owner": "Executor",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/executor/CompiledExecutionPartition.hpp",
+    "include": "Executor/include/coreOnly/tye/executor/CompiledExecutionPartition.hpp"
+  },
+  {
+    "canonical": "engine/source/Executor/include/coreOnly/tye/executor/EpochOwnerWake.hpp",
+    "owner": "Executor",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/executor/EpochOwnerWake.hpp",
+    "include": "Executor/include/coreOnly/tye/executor/EpochOwnerWake.hpp"
+  },
+  {
+    "canonical": "engine/source/Executor/include/coreOnly/tye/executor/ExecutionDiagnostics.hpp",
+    "owner": "Executor",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/executor/ExecutionDiagnostics.hpp",
+    "include": "Executor/include/coreOnly/tye/executor/ExecutionDiagnostics.hpp"
+  },
+  {
+    "canonical": "engine/source/Executor/include/coreOnly/tye/executor/ExecutionTrace.hpp",
+    "owner": "Executor",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/executor/ExecutionTrace.hpp",
+    "include": "Executor/include/coreOnly/tye/executor/ExecutionTrace.hpp"
+  },
+  {
+    "canonical": "engine/source/Executor/include/coreOnly/tye/executor/Executor.hpp",
+    "owner": "Executor",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/executor/Executor.hpp",
+    "include": "Executor/include/coreOnly/tye/executor/Executor.hpp"
+  },
+  {
+    "canonical": "engine/source/Executor/include/coreOnly/tye/executor/ExternalWorkSource.hpp",
+    "owner": "Executor",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/executor/ExternalWorkSource.hpp",
+    "include": "Executor/include/coreOnly/tye/executor/ExternalWorkSource.hpp"
+  },
+  {
+    "canonical": "engine/source/Executor/include/coreOnly/tye/executor/OneTbbVersionContract.hpp",
+    "owner": "Executor",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/executor/OneTbbVersionContract.hpp",
+    "include": "Executor/include/coreOnly/tye/executor/OneTbbVersionContract.hpp"
+  },
+  {
+    "canonical": "engine/source/ModuleManager/include/Interface/tye/module/ModuleBinaryApi.hpp",
+    "owner": "ModuleManager",
+    "category": "Interface",
+    "old": "tye/module/ModuleBinaryApi.hpp",
+    "include": "ModuleManager/include/Interface/tye/module/ModuleBinaryApi.hpp"
+  },
+  {
+    "canonical": "engine/source/ModuleManager/include/Interface/tye/module/ModuleError.hpp",
+    "owner": "ModuleManager",
+    "category": "Interface",
+    "old": "tye/module/ModuleError.hpp",
+    "include": "ModuleManager/include/Interface/tye/module/ModuleError.hpp"
+  },
+  {
+    "canonical": "engine/source/ModuleManager/include/Interface/tye/module/RuntimeModuleApi.hpp",
+    "owner": "ModuleManager",
+    "category": "Interface",
+    "old": "tye/module/RuntimeModuleApi.hpp",
+    "include": "ModuleManager/include/Interface/tye/module/RuntimeModuleApi.hpp"
+  },
+  {
+    "canonical": "engine/source/ModuleManager/include/Interface/tye/module/ModuleProtocolCApi.h",
+    "owner": "ModuleManager",
+    "category": "Interface",
+    "old": "tye/module/ModuleProtocolCApi.h",
+    "include": "ModuleManager/include/Interface/tye/module/ModuleProtocolCApi.h"
+  },
+  {
+    "canonical": "engine/source/ModuleManager/include/Interface/tye/module/ExecutionLocationCApi.h",
+    "owner": "ModuleManager",
+    "category": "Interface",
+    "old": "tye/module/ExecutionLocationCApi.h",
+    "include": "ModuleManager/include/Interface/tye/module/ExecutionLocationCApi.h"
+  },
+  {
+    "canonical": "engine/source/ModuleManager/include/Interface/tye/module/RuntimeModuleCApi.h",
+    "owner": "ModuleManager",
+    "category": "Interface",
+    "old": "tye/module/RuntimeModuleCApi.h",
+    "include": "ModuleManager/include/Interface/tye/module/RuntimeModuleCApi.h"
+  },
+  {
+    "canonical": "engine/source/ModuleManager/include/Interface/tye/module/RuntimeModuleHostApi.hpp",
+    "owner": "ModuleManager",
+    "category": "Interface",
+    "old": "tye/module/RuntimeModuleHostApi.hpp",
+    "include": "ModuleManager/include/Interface/tye/module/RuntimeModuleHostApi.hpp"
+  },
+  {
+    "canonical": "engine/source/ModuleManager/include/Support/tye/module/Capability.hpp",
+    "owner": "ModuleManager",
+    "category": "Support",
+    "old": "tye/module/Capability.hpp",
+    "include": "ModuleManager/include/Support/tye/module/Capability.hpp"
+  },
+  {
+    "canonical": "engine/source/ModuleManager/include/Support/tye/module/ControlAccess.hpp",
+    "owner": "ModuleManager",
+    "category": "Support",
+    "old": "tye/module/ControlAccess.hpp",
+    "include": "ModuleManager/include/Support/tye/module/ControlAccess.hpp"
+  },
+  {
+    "canonical": "engine/source/ModuleManager/include/Support/tye/module/RuntimeModuleDescriptorBuilder.hpp",
+    "owner": "ModuleManager",
+    "category": "Support",
+    "old": "tye/module/RuntimeModuleDescriptorBuilder.hpp",
+    "include": "ModuleManager/include/Support/tye/module/RuntimeModuleDescriptorBuilder.hpp"
+  },
+  {
+    "canonical": "engine/source/ModuleManager/include/Support/tye/module/RuntimeModuleExport.hpp",
+    "owner": "ModuleManager",
+    "category": "Support",
+    "old": "tye/module/RuntimeModuleExport.hpp",
+    "include": "ModuleManager/include/Support/tye/module/RuntimeModuleExport.hpp"
+  },
+  {
+    "canonical": "engine/source/ModuleManager/include/coreOnly/tye/module/AsyncCapabilityPolicy.hpp",
+    "owner": "ModuleManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/module/AsyncCapabilityPolicy.hpp",
+    "include": "ModuleManager/include/coreOnly/tye/module/AsyncCapabilityPolicy.hpp"
+  },
+  {
+    "canonical": "engine/source/ModuleManager/include/coreOnly/tye/module/DataSchema.hpp",
+    "owner": "ModuleManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/module/DataSchema.hpp",
+    "include": "ModuleManager/include/coreOnly/tye/module/DataSchema.hpp"
+  },
+  {
+    "canonical": "engine/source/ModuleManager/include/coreOnly/tye/module/FoundationTypeIds.hpp",
+    "owner": "ModuleManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/module/FoundationTypeIds.hpp",
+    "include": "ModuleManager/include/coreOnly/tye/module/FoundationTypeIds.hpp"
+  },
+  {
+    "canonical": "engine/source/ModuleManager/include/coreOnly/tye/module/ModuleBinaryApi.hpp",
+    "owner": "ModuleManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/module/ModuleBinaryApi.hpp",
+    "include": "ModuleManager/include/coreOnly/tye/module/ModuleBinaryApi.hpp"
+  },
+  {
+    "canonical": "engine/source/ModuleManager/include/coreOnly/tye/module/ModulePlanBudget.hpp",
+    "owner": "ModuleManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/module/ModulePlanBudget.hpp",
+    "include": "ModuleManager/include/coreOnly/tye/module/ModulePlanBudget.hpp"
+  },
+  {
+    "canonical": "engine/source/ModuleManager/include/coreOnly/tye/module/ModuleDescriptor.hpp",
+    "owner": "ModuleManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/module/ModuleDescriptor.hpp",
+    "include": "ModuleManager/include/coreOnly/tye/module/ModuleDescriptor.hpp"
+  },
+  {
+    "canonical": "engine/source/ModuleManager/include/coreOnly/tye/module/ModuleGenerationPolicy.hpp",
+    "owner": "ModuleManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/module/ModuleGenerationPolicy.hpp",
+    "include": "ModuleManager/include/coreOnly/tye/module/ModuleGenerationPolicy.hpp"
+  },
+  {
+    "canonical": "engine/source/ModuleManager/include/coreOnly/tye/module/ModuleKind.hpp",
+    "owner": "ModuleManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/module/ModuleKind.hpp",
+    "include": "ModuleManager/include/coreOnly/tye/module/ModuleKind.hpp"
+  },
+  {
+    "canonical": "engine/source/ModuleManager/include/coreOnly/tye/module/ModuleLifecycleTestHooks.hpp",
+    "owner": "ModuleManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/module/ModuleLifecycleTestHooks.hpp",
+    "include": "ModuleManager/include/coreOnly/tye/module/ModuleLifecycleTestHooks.hpp"
+  },
+  {
+    "canonical": "engine/source/ModuleManager/include/coreOnly/tye/module/ModuleLoadRequest.hpp",
+    "owner": "ModuleManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/module/ModuleLoadRequest.hpp",
+    "include": "ModuleManager/include/coreOnly/tye/module/ModuleLoadRequest.hpp"
+  },
+  {
+    "canonical": "engine/source/ModuleManager/include/coreOnly/tye/module/ModuleManager.hpp",
+    "owner": "ModuleManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/module/ModuleManager.hpp",
+    "include": "ModuleManager/include/coreOnly/tye/module/ModuleManager.hpp"
+  },
+  {
+    "canonical": "engine/source/ModuleManager/include/coreOnly/tye/module/ModuleManifest.hpp",
+    "owner": "ModuleManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/module/ModuleManifest.hpp",
+    "include": "ModuleManager/include/coreOnly/tye/module/ModuleManifest.hpp"
+  },
+  {
+    "canonical": "engine/source/ModuleManager/include/coreOnly/tye/module/ModuleManifestLoader.hpp",
+    "owner": "ModuleManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/module/ModuleManifestLoader.hpp",
+    "include": "ModuleManager/include/coreOnly/tye/module/ModuleManifestLoader.hpp"
+  },
+  {
+    "canonical": "engine/source/ModuleManager/include/coreOnly/tye/module/ModuleState.hpp",
+    "owner": "ModuleManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/module/ModuleState.hpp",
+    "include": "ModuleManager/include/coreOnly/tye/module/ModuleState.hpp"
+  },
+  {
+    "canonical": "engine/source/ModuleManager/include/coreOnly/tye/module/RuntimeModuleDescriptorReader.hpp",
+    "owner": "ModuleManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/module/RuntimeModuleDescriptorReader.hpp",
+    "include": "ModuleManager/include/coreOnly/tye/module/RuntimeModuleDescriptorReader.hpp"
+  },
+  {
+    "canonical": "engine/source/ModuleManager/include/coreOnly/tye/module/detail/ModuleRecord.hpp",
+    "owner": "ModuleManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/module/detail/ModuleRecord.hpp",
+    "include": "ModuleManager/include/coreOnly/tye/module/detail/ModuleRecord.hpp"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/Interface/tye/resource/ResourceBoundary.hpp",
+    "owner": "ResourceManager",
+    "category": "Interface",
+    "old": "tye/resource/ResourceBoundary.hpp",
+    "include": "ResourceManager/include/Interface/tye/resource/ResourceBoundary.hpp"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/Interface/tye/resource/ResourceCatalogCApi.h",
+    "owner": "ResourceManager",
+    "category": "Interface",
+    "old": "tye/resource/ResourceCatalogCApi.h",
+    "include": "ResourceManager/include/Interface/tye/resource/ResourceCatalogCApi.h"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/Interface/tye/resource/ResourceCodecProviderCApi.h",
+    "owner": "ResourceManager",
+    "category": "Interface",
+    "old": "tye/resource/ResourceCodecProviderCApi.h",
+    "include": "ResourceManager/include/Interface/tye/resource/ResourceCodecProviderCApi.h"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/Interface/tye/resource/ResourceCommandAccessDomain.hpp",
+    "owner": "ResourceManager",
+    "category": "Interface",
+    "old": "tye/resource/ResourceCommandAccessDomain.hpp",
+    "include": "ResourceManager/include/Interface/tye/resource/ResourceCommandAccessDomain.hpp"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/Interface/tye/resource/ResourceImporterCApi.h",
+    "owner": "ResourceManager",
+    "category": "Interface",
+    "old": "tye/resource/ResourceImporterCApi.h",
+    "include": "ResourceManager/include/Interface/tye/resource/ResourceImporterCApi.h"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/Interface/tye/resource/ResourceLoadCApi.h",
+    "owner": "ResourceManager",
+    "category": "Interface",
+    "old": "tye/resource/ResourceLoadCApi.h",
+    "include": "ResourceManager/include/Interface/tye/resource/ResourceLoadCApi.h"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/Interface/tye/resource/ResourceModuleApi.hpp",
+    "owner": "ResourceManager",
+    "category": "Interface",
+    "old": "tye/resource/ResourceModuleApi.hpp",
+    "include": "ResourceManager/include/Interface/tye/resource/ResourceModuleApi.hpp"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/Interface/tye/resource/ResourceNativeCApi.h",
+    "owner": "ResourceManager",
+    "category": "Interface",
+    "old": "tye/resource/ResourceNativeCApi.h",
+    "include": "ResourceManager/include/Interface/tye/resource/ResourceNativeCApi.h"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/Interface/tye/resource/ResourceTypes.hpp",
+    "owner": "ResourceManager",
+    "category": "Interface",
+    "old": "tye/resource/ResourceTypes.hpp",
+    "include": "ResourceManager/include/Interface/tye/resource/ResourceTypes.hpp"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/Interface/tye/resource/ResourceViewCApi.h",
+    "owner": "ResourceManager",
+    "category": "Interface",
+    "old": "tye/resource/ResourceViewCApi.h",
+    "include": "ResourceManager/include/Interface/tye/resource/ResourceViewCApi.h"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/Interface/tye/resource/Revision.hpp",
+    "owner": "ResourceManager",
+    "category": "Interface",
+    "old": "tye/resource/Revision.hpp",
+    "include": "ResourceManager/include/Interface/tye/resource/Revision.hpp"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/Support/tye/resource/NativeResourceTypeToken.hpp",
+    "owner": "ResourceManager",
+    "category": "Support",
+    "old": "tye/resource/NativeResourceTypeToken.hpp",
+    "include": "ResourceManager/include/Support/tye/resource/NativeResourceTypeToken.hpp"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/Support/tye/resource/ResourceCatalogAuthor.hpp",
+    "owner": "ResourceManager",
+    "category": "Support",
+    "old": "tye/resource/ResourceCatalogAuthor.hpp",
+    "include": "ResourceManager/include/Support/tye/resource/ResourceCatalogAuthor.hpp"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/Support/tye/resource/ResourceClient.hpp",
+    "owner": "ResourceManager",
+    "category": "Support",
+    "old": "tye/resource/ResourceClient.hpp",
+    "include": "ResourceManager/include/Support/tye/resource/ResourceClient.hpp"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/Support/tye/resource/ResourceImporterAuthor.hpp",
+    "owner": "ResourceManager",
+    "category": "Support",
+    "old": "tye/resource/ResourceImporterAuthor.hpp",
+    "include": "ResourceManager/include/Support/tye/resource/ResourceImporterAuthor.hpp"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/Support/tye/resource/ResourceLoad.hpp",
+    "owner": "ResourceManager",
+    "category": "Support",
+    "old": "tye/resource/ResourceLoad.hpp",
+    "include": "ResourceManager/include/Support/tye/resource/ResourceLoad.hpp"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/Support/tye/resource/ResourceSerialization.hpp",
+    "owner": "ResourceManager",
+    "category": "Support",
+    "old": "tye/resource/ResourceSerialization.hpp",
+    "include": "ResourceManager/include/Support/tye/resource/ResourceSerialization.hpp"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/Support/tye/resource/ResourceView.hpp",
+    "owner": "ResourceManager",
+    "category": "Support",
+    "old": "tye/resource/ResourceView.hpp",
+    "include": "ResourceManager/include/Support/tye/resource/ResourceView.hpp"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/coreOnly/tye/resource/ResourceCommandAccess.hpp",
+    "owner": "ResourceManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/resource/ResourceCommandAccess.hpp",
+    "include": "ResourceManager/include/coreOnly/tye/resource/ResourceCommandAccess.hpp"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/coreOnly/tye/resource/ResourceConfiguration.hpp",
+    "owner": "ResourceManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/resource/ResourceConfiguration.hpp",
+    "include": "ResourceManager/include/coreOnly/tye/resource/ResourceConfiguration.hpp"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/coreOnly/tye/resource/ResourceHostApiProvider.hpp",
+    "owner": "ResourceManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/resource/ResourceHostApiProvider.hpp",
+    "include": "ResourceManager/include/coreOnly/tye/resource/ResourceHostApiProvider.hpp"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/coreOnly/tye/resource/ResourceIdentity.hpp",
+    "owner": "ResourceManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/resource/ResourceIdentity.hpp",
+    "include": "ResourceManager/include/coreOnly/tye/resource/ResourceIdentity.hpp"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/coreOnly/tye/resource/ResourceLoadScope.hpp",
+    "owner": "ResourceManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/resource/ResourceLoadScope.hpp",
+    "include": "ResourceManager/include/coreOnly/tye/resource/ResourceLoadScope.hpp"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/coreOnly/tye/resource/ResourceManager.hpp",
+    "owner": "ResourceManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/resource/ResourceManager.hpp",
+    "include": "ResourceManager/include/coreOnly/tye/resource/ResourceManager.hpp"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/coreOnly/tye/resource/ResourceManagerTestHooks.hpp",
+    "owner": "ResourceManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/resource/ResourceManagerTestHooks.hpp",
+    "include": "ResourceManager/include/coreOnly/tye/resource/ResourceManagerTestHooks.hpp"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/coreOnly/tye/resource/ResourceMemoryAccounting.hpp",
+    "owner": "ResourceManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/resource/ResourceMemoryAccounting.hpp",
+    "include": "ResourceManager/include/coreOnly/tye/resource/ResourceMemoryAccounting.hpp"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/coreOnly/tye/resource/ResourceMetadataMemory.hpp",
+    "owner": "ResourceManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/resource/ResourceMetadataMemory.hpp",
+    "include": "ResourceManager/include/coreOnly/tye/resource/ResourceMetadataMemory.hpp"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/coreOnly/tye/resource/ResourceReloadMemory.hpp",
+    "owner": "ResourceManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/resource/ResourceReloadMemory.hpp",
+    "include": "ResourceManager/include/coreOnly/tye/resource/ResourceReloadMemory.hpp"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/coreOnly/tye/resource/ResourceSynchronization.hpp",
+    "owner": "ResourceManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/resource/ResourceSynchronization.hpp",
+    "include": "ResourceManager/include/coreOnly/tye/resource/ResourceSynchronization.hpp"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/coreOnly/tye/resource/detail/ManagedResource.hpp",
+    "owner": "ResourceManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/resource/detail/ManagedResource.hpp",
+    "include": "ResourceManager/include/coreOnly/tye/resource/detail/ManagedResource.hpp"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/coreOnly/tye/resource/detail/ResourceCodec.hpp",
+    "owner": "ResourceManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/resource/detail/ResourceCodec.hpp",
+    "include": "ResourceManager/include/coreOnly/tye/resource/detail/ResourceCodec.hpp"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/coreOnly/tye/resource/detail/ResourceLoadIdentity.hpp",
+    "owner": "ResourceManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/resource/detail/ResourceLoadIdentity.hpp",
+    "include": "ResourceManager/include/coreOnly/tye/resource/detail/ResourceLoadIdentity.hpp"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/coreOnly/tye/resource/detail/ResourcePackage.hpp",
+    "owner": "ResourceManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/resource/detail/ResourcePackage.hpp",
+    "include": "ResourceManager/include/coreOnly/tye/resource/detail/ResourcePackage.hpp"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/coreOnly/tye/resource/detail/ResourcePayloadAccess.hpp",
+    "owner": "ResourceManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/resource/detail/ResourcePayloadAccess.hpp",
+    "include": "ResourceManager/include/coreOnly/tye/resource/detail/ResourcePayloadAccess.hpp"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/coreOnly/tye/resource/detail/ResourceRecord.hpp",
+    "owner": "ResourceManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/resource/detail/ResourceRecord.hpp",
+    "include": "ResourceManager/include/coreOnly/tye/resource/detail/ResourceRecord.hpp"
+  },
+  {
+    "canonical": "engine/source/ResourceManager/include/coreOnly/tye/resource/detail/ResourceViewValidation.hpp",
+    "owner": "ResourceManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/resource/detail/ResourceViewValidation.hpp",
+    "include": "ResourceManager/include/coreOnly/tye/resource/detail/ResourceViewValidation.hpp"
+  },
+  {
+    "canonical": "engine/source/RuntimeControl/include/coreOnly/tye/runtime/RuntimeAssemblyPlan.hpp",
+    "owner": "RuntimeControl",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/runtime/RuntimeAssemblyPlan.hpp",
+    "include": "RuntimeControl/include/coreOnly/tye/runtime/RuntimeAssemblyPlan.hpp"
+  },
+  {
+    "canonical": "engine/source/RuntimeControl/include/coreOnly/tye/runtime/RuntimeChangeCoordinator.hpp",
+    "owner": "RuntimeControl",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/runtime/RuntimeChangeCoordinator.hpp",
+    "include": "RuntimeControl/include/coreOnly/tye/runtime/RuntimeChangeCoordinator.hpp"
+  },
+  {
+    "canonical": "engine/source/RuntimeControl/include/coreOnly/tye/runtime/RuntimeControl.hpp",
+    "owner": "RuntimeControl",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/runtime/RuntimeControl.hpp",
+    "include": "RuntimeControl/include/coreOnly/tye/runtime/RuntimeControl.hpp"
+  },
+  {
+    "canonical": "engine/source/RuntimeControl/include/coreOnly/tye/runtime/RuntimeControlTestHooks.hpp",
+    "owner": "RuntimeControl",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/runtime/RuntimeControlTestHooks.hpp",
+    "include": "RuntimeControl/include/coreOnly/tye/runtime/RuntimeControlTestHooks.hpp"
+  },
+  {
+    "canonical": "engine/source/RuntimeControl/include/coreOnly/tye/runtime/RuntimeControlTypes.hpp",
+    "owner": "RuntimeControl",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/runtime/RuntimeControlTypes.hpp",
+    "include": "RuntimeControl/include/coreOnly/tye/runtime/RuntimeControlTypes.hpp"
+  },
+  {
+    "canonical": "engine/source/RuntimeControl/include/coreOnly/tye/runtime/RuntimeDiagnosticSnapshot.hpp",
+    "owner": "RuntimeControl",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/runtime/RuntimeDiagnosticSnapshot.hpp",
+    "include": "RuntimeControl/include/coreOnly/tye/runtime/RuntimeDiagnosticSnapshot.hpp"
+  },
+  {
+    "canonical": "engine/source/RuntimeControl/include/coreOnly/tye/runtime/RuntimeStartupComposer.hpp",
+    "owner": "RuntimeControl",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/runtime/RuntimeStartupComposer.hpp",
+    "include": "RuntimeControl/include/coreOnly/tye/runtime/RuntimeStartupComposer.hpp"
+  },
+  {
+    "canonical": "engine/source/Scheduler/include/Interface/tye/system/BoundaryContract.hpp",
+    "owner": "Scheduler",
+    "category": "Interface",
+    "old": "tye/system/BoundaryContract.hpp",
+    "include": "Scheduler/include/Interface/tye/system/BoundaryContract.hpp"
+  },
+  {
+    "canonical": "engine/source/Scheduler/include/Interface/tye/system/CheckPoint.hpp",
+    "owner": "Scheduler",
+    "category": "Interface",
+    "old": "tye/system/CheckPoint.hpp",
+    "include": "Scheduler/include/Interface/tye/system/CheckPoint.hpp"
+  },
+  {
+    "canonical": "engine/source/Scheduler/include/Interface/tye/system/CommandAccess.hpp",
+    "owner": "Scheduler",
+    "category": "Interface",
+    "old": "tye/system/CommandAccess.hpp",
+    "include": "Scheduler/include/Interface/tye/system/CommandAccess.hpp"
+  },
+  {
+    "canonical": "engine/source/Scheduler/include/Interface/tye/system/CommandContext.hpp",
+    "owner": "Scheduler",
+    "category": "Interface",
+    "old": "tye/system/CommandContext.hpp",
+    "include": "Scheduler/include/Interface/tye/system/CommandContext.hpp"
+  },
+  {
+    "canonical": "engine/source/Scheduler/include/Interface/tye/system/CommandIdentity.hpp",
+    "owner": "Scheduler",
+    "category": "Interface",
+    "old": "tye/system/CommandIdentity.hpp",
+    "include": "Scheduler/include/Interface/tye/system/CommandIdentity.hpp"
+  },
+  {
+    "canonical": "engine/source/Scheduler/include/Interface/tye/system/CommandRegistration.hpp",
+    "owner": "Scheduler",
+    "category": "Interface",
+    "old": "tye/system/CommandRegistration.hpp",
+    "include": "Scheduler/include/Interface/tye/system/CommandRegistration.hpp"
+  },
+  {
+    "canonical": "engine/source/Scheduler/include/Interface/tye/system/CommandResult.hpp",
+    "owner": "Scheduler",
+    "category": "Interface",
+    "old": "tye/system/CommandResult.hpp",
+    "include": "Scheduler/include/Interface/tye/system/CommandResult.hpp"
+  },
+  {
+    "canonical": "engine/source/Scheduler/include/Interface/tye/system/CommandSpec.hpp",
+    "owner": "Scheduler",
+    "category": "Interface",
+    "old": "tye/system/CommandSpec.hpp",
+    "include": "Scheduler/include/Interface/tye/system/CommandSpec.hpp"
+  },
+  {
+    "canonical": "engine/source/Scheduler/include/Interface/tye/system/ExecutionAffinity.hpp",
+    "owner": "Scheduler",
+    "category": "Interface",
+    "old": "tye/system/ExecutionAffinity.hpp",
+    "include": "Scheduler/include/Interface/tye/system/ExecutionAffinity.hpp"
+  },
+  {
+    "canonical": "engine/source/Scheduler/include/Interface/tye/system/ISystemHostProvider.hpp",
+    "owner": "Scheduler",
+    "category": "Interface",
+    "old": "tye/system/ISystemHostProvider.hpp",
+    "include": "Scheduler/include/Interface/tye/system/ISystemHostProvider.hpp"
+  },
+  {
+    "canonical": "engine/source/Scheduler/include/Interface/tye/system/SchedulerCommand.hpp",
+    "owner": "Scheduler",
+    "category": "Interface",
+    "old": "tye/system/SchedulerCommand.hpp",
+    "include": "Scheduler/include/Interface/tye/system/SchedulerCommand.hpp"
+  },
+  {
+    "canonical": "engine/source/Scheduler/include/Interface/tye/system/SchedulerScope.hpp",
+    "owner": "Scheduler",
+    "category": "Interface",
+    "old": "tye/system/SchedulerScope.hpp",
+    "include": "Scheduler/include/Interface/tye/system/SchedulerScope.hpp"
+  },
+  {
+    "canonical": "engine/source/Scheduler/include/Interface/tye/system/SystemHost.hpp",
+    "owner": "Scheduler",
+    "category": "Interface",
+    "old": "tye/system/SystemHost.hpp",
+    "include": "Scheduler/include/Interface/tye/system/SystemHost.hpp"
+  },
+  {
+    "canonical": "engine/source/Scheduler/include/Support/tye/system/CommandFormat.hpp",
+    "owner": "Scheduler",
+    "category": "Support",
+    "old": "tye/system/CommandFormat.hpp",
+    "include": "Scheduler/include/Support/tye/system/CommandFormat.hpp"
+  },
+  {
+    "canonical": "engine/source/Scheduler/include/Support/tye/system/CommandPackage.hpp",
+    "owner": "Scheduler",
+    "category": "Support",
+    "old": "tye/system/CommandPackage.hpp",
+    "include": "Scheduler/include/Support/tye/system/CommandPackage.hpp"
+  },
+  {
+    "canonical": "engine/source/Scheduler/include/coreOnly/tye/scheduler/PublicationClosure.hpp",
+    "owner": "Scheduler",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/scheduler/PublicationClosure.hpp",
+    "include": "Scheduler/include/coreOnly/tye/scheduler/PublicationClosure.hpp"
+  },
+  {
+    "canonical": "engine/source/Scheduler/include/coreOnly/tye/scheduler/RuntimePlanPartitioner.hpp",
+    "owner": "Scheduler",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/scheduler/RuntimePlanPartitioner.hpp",
+    "include": "Scheduler/include/coreOnly/tye/scheduler/RuntimePlanPartitioner.hpp"
+  },
+  {
+    "canonical": "engine/source/Scheduler/include/coreOnly/tye/scheduler/Scheduler.hpp",
+    "owner": "Scheduler",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/scheduler/Scheduler.hpp",
+    "include": "Scheduler/include/coreOnly/tye/scheduler/Scheduler.hpp"
+  },
+  {
+    "canonical": "engine/source/Scheduler/include/coreOnly/tye/scheduler/SchedulerDiagnostics.hpp",
+    "owner": "Scheduler",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/scheduler/SchedulerDiagnostics.hpp",
+    "include": "Scheduler/include/coreOnly/tye/scheduler/SchedulerDiagnostics.hpp"
+  },
+  {
+    "canonical": "engine/source/Scheduler/include/coreOnly/tye/scheduler/SchedulerIntegration.hpp",
+    "owner": "Scheduler",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/scheduler/SchedulerIntegration.hpp",
+    "include": "Scheduler/include/coreOnly/tye/scheduler/SchedulerIntegration.hpp"
+  },
+  {
+    "canonical": "engine/source/Scheduler/include/coreOnly/tye/scheduler/SchedulerTestHooks.hpp",
+    "owner": "Scheduler",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/scheduler/SchedulerTestHooks.hpp",
+    "include": "Scheduler/include/coreOnly/tye/scheduler/SchedulerTestHooks.hpp"
+  },
+  {
+    "canonical": "engine/source/Scheduler/include/coreOnly/tye/scheduler/HostBuildContextAccess.hpp",
+    "owner": "Scheduler",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/scheduler/HostBuildContextAccess.hpp",
+    "include": "Scheduler/include/coreOnly/tye/scheduler/HostBuildContextAccess.hpp"
+  },
+  {
+    "canonical": "engine/source/Scheduler/include/coreOnly/tye/scheduler/SystemHostTopologyTransaction.hpp",
+    "owner": "Scheduler",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/scheduler/SystemHostTopologyTransaction.hpp",
+    "include": "Scheduler/include/coreOnly/tye/scheduler/SystemHostTopologyTransaction.hpp"
+  },
+  {
+    "canonical": "engine/source/WorldManager/include/Interface/tye/world/StaticContext.hpp",
+    "owner": "WorldManager",
+    "category": "Interface",
+    "old": "tye/world/StaticContext.hpp",
+    "include": "WorldManager/include/Interface/tye/world/StaticContext.hpp"
+  },
+  {
+    "canonical": "engine/source/WorldManager/include/Interface/tye/world/WorldInstanceContext.hpp",
+    "owner": "WorldManager",
+    "category": "Interface",
+    "old": "tye/world/WorldInstanceContext.hpp",
+    "include": "WorldManager/include/Interface/tye/world/WorldInstanceContext.hpp"
+  },
+  {
+    "canonical": "engine/source/WorldManager/include/Interface/tye/world/WorldBindingKey.hpp",
+    "owner": "WorldManager",
+    "category": "Interface",
+    "old": "tye/world/WorldBindingKey.hpp",
+    "include": "WorldManager/include/Interface/tye/world/WorldBindingKey.hpp"
+  },
+  {
+    "canonical": "engine/source/WorldManager/include/Interface/tye/world/WorldContext.hpp",
+    "owner": "WorldManager",
+    "category": "Interface",
+    "old": "tye/world/WorldContext.hpp",
+    "include": "WorldManager/include/Interface/tye/world/WorldContext.hpp"
+  },
+  {
+    "canonical": "engine/source/WorldManager/include/Support/tye/world/WorldCommand.hpp",
+    "owner": "WorldManager",
+    "category": "Support",
+    "old": "tye/world/WorldCommand.hpp",
+    "include": "WorldManager/include/Support/tye/world/WorldCommand.hpp"
+  },
+  {
+    "canonical": "engine/source/WorldManager/include/Support/tye/world/WorldSystemHost.hpp",
+    "owner": "WorldManager",
+    "category": "Support",
+    "old": "tye/world/WorldSystemHost.hpp",
+    "include": "WorldManager/include/Support/tye/world/WorldSystemHost.hpp"
+  },
+  {
+    "canonical": "engine/source/WorldManager/include/coreOnly/tye/world/AccessCAbiBridge.hpp",
+    "owner": "WorldManager",
+    "category": "coreOnly",
+    "old": "tye/world/AccessCAbiBridge.hpp",
+    "include": "WorldManager/include/coreOnly/tye/world/AccessCAbiBridge.hpp"
+  },
+  {
+    "canonical": "engine/source/WorldManager/include/coreOnly/tye/world/AccessRegistry.hpp",
+    "owner": "WorldManager",
+    "category": "coreOnly",
+    "old": "tye/world/AccessRegistry.hpp",
+    "include": "WorldManager/include/coreOnly/tye/world/AccessRegistry.hpp"
+  },
+  {
+    "canonical": "engine/source/WorldManager/include/coreOnly/tye/world/ContextEntry.hpp",
+    "owner": "WorldManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/world/ContextEntry.hpp",
+    "include": "WorldManager/include/coreOnly/tye/world/ContextEntry.hpp"
+  },
+  {
+    "canonical": "engine/source/WorldManager/include/coreOnly/tye/world/OpaqueContextRequest.hpp",
+    "owner": "WorldManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/world/OpaqueContextRequest.hpp",
+    "include": "WorldManager/include/coreOnly/tye/world/OpaqueContextRequest.hpp"
+  },
+  {
+    "canonical": "engine/source/WorldManager/include/coreOnly/tye/world/StaticSystemHost.hpp",
+    "owner": "WorldManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/world/StaticSystemHost.hpp",
+    "include": "WorldManager/include/coreOnly/tye/world/StaticSystemHost.hpp"
+  },
+  {
+    "canonical": "engine/source/WorldManager/include/coreOnly/tye/world/ValidationMode.hpp",
+    "owner": "WorldManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/world/ValidationMode.hpp",
+    "include": "WorldManager/include/coreOnly/tye/world/ValidationMode.hpp"
+  },
+  {
+    "canonical": "engine/source/WorldManager/include/coreOnly/tye/world/World.hpp",
+    "owner": "WorldManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/world/World.hpp",
+    "include": "WorldManager/include/coreOnly/tye/world/World.hpp"
+  },
+  {
+    "canonical": "engine/source/WorldManager/include/coreOnly/tye/world/WorldCommandAccess.hpp",
+    "owner": "WorldManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/world/WorldCommandAccess.hpp",
+    "include": "WorldManager/include/coreOnly/tye/world/WorldCommandAccess.hpp"
+  },
+  {
+    "canonical": "engine/source/WorldManager/include/coreOnly/tye/world/WorldCommandAccessDomain.hpp",
+    "owner": "WorldManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/world/WorldCommandAccessDomain.hpp",
+    "include": "WorldManager/include/coreOnly/tye/world/WorldCommandAccessDomain.hpp"
+  },
+  {
+    "canonical": "engine/source/WorldManager/include/coreOnly/tye/world/LocationObjectConstruction.hpp",
+    "owner": "WorldManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/world/LocationObjectConstruction.hpp",
+    "include": "WorldManager/include/coreOnly/tye/world/LocationObjectConstruction.hpp"
+  },
+  {
+    "canonical": "engine/source/WorldManager/include/coreOnly/tye/world/WorldManager.hpp",
+    "owner": "WorldManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/world/WorldManager.hpp",
+    "include": "WorldManager/include/coreOnly/tye/world/WorldManager.hpp"
+  },
+  {
+    "canonical": "engine/source/WorldManager/include/coreOnly/tye/world/WorldManagerTestHooks.hpp",
+    "owner": "WorldManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/world/WorldManagerTestHooks.hpp",
+    "include": "WorldManager/include/coreOnly/tye/world/WorldManagerTestHooks.hpp"
+  },
+  {
+    "canonical": "engine/source/WorldManager/include/coreOnly/tye/world/WorldModuleMode.hpp",
+    "owner": "WorldManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/world/WorldModuleMode.hpp",
+    "include": "WorldManager/include/coreOnly/tye/world/WorldModuleMode.hpp"
+  },
+  {
+    "canonical": "engine/source/WorldManager/include/coreOnly/tye/world/WorldSchedulerScope.hpp",
+    "owner": "WorldManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/world/WorldSchedulerScope.hpp",
+    "include": "WorldManager/include/coreOnly/tye/world/WorldSchedulerScope.hpp"
+  },
+  {
+    "canonical": "engine/source/WorldManager/include/coreOnly/tye/world/WorldState.hpp",
+    "owner": "WorldManager",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/world/WorldState.hpp",
+    "include": "WorldManager/include/coreOnly/tye/world/WorldState.hpp"
+  },
+  {
+    "canonical": "engine/source/common/include/coreOnly/tye/common/AsyncHostPolicy.hpp",
+    "owner": "common",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/common/AsyncHostPolicy.hpp",
+    "include": "common/include/coreOnly/tye/common/AsyncHostPolicy.hpp"
+  },
+  {
+    "canonical": "engine/source/common/include/coreOnly/tye/common/BudgetLedger.hpp",
+    "owner": "common",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/common/BudgetLedger.hpp",
+    "include": "common/include/coreOnly/tye/common/BudgetLedger.hpp"
+  },
+  {
+    "canonical": "engine/source/Executor/include/coreOnly/tye/execution/LocationRoot.hpp",
+    "owner": "Executor",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/execution/LocationRoot.hpp",
+    "include": "Executor/include/coreOnly/tye/execution/LocationRoot.hpp"
+  },
+  {
+    "canonical": "engine/source/common/include/coreOnly/tye/common/HostCodeOwnerFactory.hpp",
+    "owner": "common",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/common/HostCodeOwnerFactory.hpp",
+    "include": "common/include/coreOnly/tye/common/HostCodeOwnerFactory.hpp"
+  },
+  {
+    "canonical": "engine/source/common/include/coreOnly/tye/common/CAbiDiagnosticAdapter.hpp",
+    "owner": "common",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/common/CAbiDiagnosticAdapter.hpp",
+    "include": "common/include/coreOnly/tye/common/CAbiDiagnosticAdapter.hpp"
+  },
+  {
+    "canonical": "engine/source/common/include/coreOnly/tye/common/CheckedIdentity.hpp",
+    "owner": "common",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/common/CheckedIdentity.hpp",
+    "include": "common/include/coreOnly/tye/common/CheckedIdentity.hpp"
+  },
+  {
+    "canonical": "engine/source/common/include/coreOnly/tye/common/DiagnosticBridge.hpp",
+    "owner": "common",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/common/DiagnosticBridge.hpp",
+    "include": "common/include/coreOnly/tye/common/DiagnosticBridge.hpp"
+  },
+  {
+    "canonical": "engine/source/common/include/coreOnly/tye/common/EventLog.hpp",
+    "owner": "common",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/common/EventLog.hpp",
+    "include": "common/include/coreOnly/tye/common/EventLog.hpp"
+  },
+  {
+    "canonical": "engine/source/common/include/coreOnly/tye/common/GenerationalSlotMap.hpp",
+    "owner": "common",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/common/GenerationalSlotMap.hpp",
+    "include": "common/include/coreOnly/tye/common/GenerationalSlotMap.hpp"
+  },
+  {
+    "canonical": "engine/source/common/include/coreOnly/tye/common/IdentityTestAccess.hpp",
+    "owner": "common",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/common/IdentityTestAccess.hpp",
+    "include": "common/include/coreOnly/tye/common/IdentityTestAccess.hpp"
+  },
+  {
+    "canonical": "engine/source/common/include/coreOnly/tye/common/NativeLibrary.hpp",
+    "owner": "common",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/common/NativeLibrary.hpp",
+    "include": "common/include/coreOnly/tye/common/NativeLibrary.hpp"
+  },
+  {
+    "canonical": "engine/source/common/include/coreOnly/tye/common/NativeLibraryTestHooks.hpp",
+    "owner": "common",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/common/NativeLibraryTestHooks.hpp",
+    "include": "common/include/coreOnly/tye/common/NativeLibraryTestHooks.hpp"
+  },
+  {
+    "canonical": "engine/source/common/include/coreOnly/tye/common/HostAdmissionGuard.hpp",
+    "owner": "common",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/common/HostAdmissionGuard.hpp",
+    "include": "common/include/coreOnly/tye/common/HostAdmissionGuard.hpp"
+  },
+  {
+    "canonical": "engine/source/common/include/coreOnly/tye/common/HostBorrowIdentity.hpp",
+    "owner": "common",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/common/HostBorrowIdentity.hpp",
+    "include": "common/include/coreOnly/tye/common/HostBorrowIdentity.hpp"
+  },
+  {
+    "canonical": "engine/source/common/include/coreOnly/tye/common/PublicationVisibility.hpp",
+    "owner": "common",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/common/PublicationVisibility.hpp",
+    "include": "common/include/coreOnly/tye/common/PublicationVisibility.hpp"
+  },
+  {
+    "canonical": "engine/source/common/include/coreOnly/tye/common/WorkLifecycle.hpp",
+    "owner": "common",
+    "category": "coreOnly",
+    "old": "coreOnly/tye/common/WorkLifecycle.hpp",
+    "include": "common/include/coreOnly/tye/common/WorkLifecycle.hpp"
+  },
+  {
+    "canonical": "tests/external/RealModules/core_modules/Foundation/include/Interface/tye/foundation/FoundationApi.hpp",
+    "owner": "Foundation",
+    "category": "Interface",
+    "old": "tye/foundation/FoundationApi.hpp",
+    "include": "Foundation/include/Interface/tye/foundation/FoundationApi.hpp"
+  },
+  {
+    "canonical": "tests/external/RealModules/launcher_modules/AppKitLauncher/include/Interface/tye/launcher/AppKitLauncherApi.hpp",
+    "owner": "AppKitLauncher",
+    "category": "Interface",
+    "old": "tye/launcher/AppKitLauncherApi.hpp",
+    "include": "AppKitLauncher/include/Interface/tye/launcher/AppKitLauncherApi.hpp"
+  },
+  {
+    "canonical": "modules/core/Ecs/include/Interface/tye/ecs/EcsAuthoringApi.h",
+    "owner": "Ecs",
+    "category": "Interface",
+    "old": "tye/ecs/EcsAuthoringApi.h",
+    "include": "Ecs/include/Interface/tye/ecs/EcsAuthoringApi.h"
+  },
+  {
+    "canonical": "modules/core/Ecs/include/Interface/tye/ecs/EcsControlApi.hpp",
+    "owner": "Ecs",
+    "category": "Interface",
+    "old": "tye/ecs/EcsControlApi.hpp",
+    "include": "Ecs/include/Interface/tye/ecs/EcsControlApi.hpp"
+  },
+  {
+    "canonical": "modules/core/Ecs/include/Interface/tye/ecs/EcsWorldApi.h",
+    "owner": "Ecs",
+    "category": "Interface",
+    "old": "tye/ecs/EcsWorldApi.h",
+    "include": "Ecs/include/Interface/tye/ecs/EcsWorldApi.h"
+  },
+  {
+    "canonical": "modules/core/Ecs/include/Interface/tye/ecs/EcsCatalogApi.hpp",
+    "owner": "Ecs",
+    "category": "Interface",
+    "old": "tye/ecs/EcsCatalogApi.hpp",
+    "include": "Ecs/include/Interface/tye/ecs/EcsCatalogApi.hpp"
+  },
+  {
+    "canonical": "modules/core/Ecs/include/Support/tye/ecs/ComponentDataSchema.hpp",
+    "owner": "Ecs",
+    "category": "Support",
+    "old": "tye/ecs/ComponentDataSchema.hpp",
+    "include": "Ecs/include/Support/tye/ecs/ComponentDataSchema.hpp"
+  },
+  {
+    "canonical": "modules/core/Ecs/include/Support/tye/ecs/EcsBatchCommand.hpp",
+    "owner": "Ecs",
+    "category": "Support",
+    "old": "tye/ecs/EcsBatchCommand.hpp",
+    "include": "Ecs/include/Support/tye/ecs/EcsBatchCommand.hpp"
+  },
+  {
+    "canonical": "modules/core/Ecs/include/Support/tye/ecs/EcsJob.hpp",
+    "owner": "Ecs",
+    "category": "Support",
+    "old": "tye/ecs/EcsJob.hpp",
+    "include": "Ecs/include/Support/tye/ecs/EcsJob.hpp"
+  },
+  {
+    "canonical": "modules/core/Ecs/include/Support/tye/ecs/EcsSystemHost.hpp",
+    "owner": "Ecs",
+    "category": "Support",
+    "old": "tye/ecs/EcsSystemHost.hpp",
+    "include": "Ecs/include/Support/tye/ecs/EcsSystemHost.hpp"
+  },
+  {
+    "canonical": "modules/core/Ecs/include/Support/tye/ecs/EcsMarkers.hpp",
+    "owner": "Ecs",
+    "category": "Support",
+    "old": "tye/ecs/EcsMarkers.hpp",
+    "include": "Ecs/include/Support/tye/ecs/EcsMarkers.hpp"
+  },
+  {
+    "canonical": "modules/core/Ecs/include/Support/tye/ecs/EcsMarkerOperations.hpp",
+    "owner": "Ecs",
+    "category": "Support",
+    "old": "tye/ecs/EcsMarkerOperations.hpp",
+    "include": "Ecs/include/Support/tye/ecs/EcsMarkerOperations.hpp"
+  },
+  {
+    "canonical": "tests/external/RealModules/modules/Ecs/include/Data/tye/ecs/SceneResource.hpp",
+    "owner": "Ecs",
+    "category": "Data",
+    "old": "tye/ecs/SceneResource.hpp",
+    "include": "Ecs/include/Data/tye/ecs/SceneResource.hpp"
+  },
+  {
+    "canonical": "tests/external/RealModules/modules/Ecs/include/Interface/tye/ecs/EcsApi.hpp",
+    "owner": "Ecs",
+    "category": "Interface",
+    "old": "tye/ecs/EcsApi.hpp",
+    "include": "Ecs/include/Interface/tye/ecs/EcsApi.hpp"
+  },
+  {
+    "canonical": "tests/external/RealModules/modules/Ecs/include/Interface/tye/ecs/SceneView.h",
+    "owner": "Ecs",
+    "category": "Interface",
+    "old": "tye/ecs/SceneView.h",
+    "include": "Ecs/include/Interface/tye/ecs/SceneView.h"
+  },
+  {
+    "canonical": "tests/external/RealModules/modules/Gameplay/include/Interface/tye/gameplay/GameplayApi.hpp",
+    "owner": "Gameplay",
+    "category": "Interface",
+    "old": "tye/gameplay/GameplayApi.hpp",
+    "include": "Gameplay/include/Interface/tye/gameplay/GameplayApi.hpp"
+  },
+  {
+    "canonical": "tests/external/RealModules/resources/include/Support/tye/scene/SceneResourceData.hpp",
+    "owner": "resources",
+    "category": "Support",
+    "old": "tye/scene/SceneResourceData.hpp",
+    "include": "resources/include/Support/tye/scene/SceneResourceData.hpp"
+  },
+  {
+    "canonical": "tests/fixtures/resource_plugins/FakeFBX/include/Data/tye/fake_fbx/FakeFbxData.hpp",
+    "owner": "FakeFBX",
+    "category": "Data",
+    "old": "tye/fake_fbx/FakeFbxData.hpp",
+    "include": "FakeFBX/include/Data/tye/fake_fbx/FakeFbxData.hpp"
+  }
+]

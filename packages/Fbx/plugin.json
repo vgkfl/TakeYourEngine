@@ -1,0 +1,1 @@
+{"schemaVersion":2,"id":"tye.package.fbx","version":"1.0.0","requiredModules":[],"requiredPackages":[{"id":"tye.adapter.assembly_authoring","version":"1.0.0"}],"sourceRoot":"Source","projectConfiguration":{"name":"FBX importer and resource views"}}

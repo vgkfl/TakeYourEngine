@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "shader": "WetApron.metal",
+  "parameters": [
+    1.0,
+    0.6,
+    1.0,
+    0.0931
+  ],
+  "useModelInputs": true,
+  "layout": [
+    {
+      "id": "wetness",
+      "name": "湿润程度"
+    },
+    {
+      "id": "rain",
+      "name": "雨量"
+    },
+    {
+      "id": "reflection",
+      "name": "反射权重"
+    },
+    {
+      "id": "reflectionLod",
+      "name": "反射 LOD 偏移"
+    }
+  ]
+}

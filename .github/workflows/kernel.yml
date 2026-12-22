@@ -1,0 +1,28 @@
+name: Kernel checks
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  kernel:
+    runs-on: macos-15
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Prepare oneTBB 2023.1.0
+        run: |
+          git clone --depth 1 --branch v2023.1.0 https://github.com/uxlfoundation/oneTBB.git .cache/third-party/onetbb
+          test "$(git -C .cache/third-party/onetbb rev-parse HEAD)" = 3046c8b0c29df995980003ea24f4d78c80ec0c8d
+      - name: Configure
+        run: |
+          cmake -S . -B .build/kernel -DCMAKE_BUILD_TYPE=Release \
+            -DTYE_KERNEL_PACKAGE_ONLY=ON \
+            -DTYE_ONETBB_SOURCE_DIR="$PWD/.cache/third-party/onetbb"
+      - name: Build and test
+        run: |
+          cmake --build .build/kernel --target kernel_package_checks --parallel 4
+          ctest --test-dir .build/kernel --output-on-failure

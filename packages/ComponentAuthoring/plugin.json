@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 2,
+  "id": "tye.adapter.component_authoring",
+  "version": "1.0.0",
+  "requiredModules": [],
+  "requiredPackages": [{"id":"tye.adapter.assembly_authoring","version":"1.0.0"}],
+  "sourceRoot": "Source",
+  "projectConfiguration": {"name": "Component authoring adapter", "language": "C++20"}
+}
