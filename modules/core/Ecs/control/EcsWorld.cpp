@@ -608,8 +608,9 @@ std::uint32_t World::VisitWriteJoin(const std::uint64_t* types,
         if (accessFlags[i] != TYE_ECS_ACCESS_READ_V1 &&
             accessFlags[i] != TYE_ECS_ACCESS_WRITE_V1)
             return TYE_ECS_INVALID_V1;
-        terms[i] = {types[i], accessFlags[i] == TYE_ECS_ACCESS_WRITE_V1
-                                 ? TYE_ECS_QUERY_WRITE_V1 : TYE_ECS_QUERY_READ_V1};
+        terms[i] = {types[i], static_cast<std::uint32_t>(
+                                 accessFlags[i] == TYE_ECS_ACCESS_WRITE_V1
+                                     ? TYE_ECS_QUERY_WRITE_V1 : TYE_ECS_QUERY_READ_V1)};
     }
     return VisitWriteQuery(terms.data(), typeCount, callback, context);
 }

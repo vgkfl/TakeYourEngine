@@ -177,12 +177,12 @@ template<class T>constexpr const char* ComponentHelp() {
     if constexpr(std::is_same_v<T,UiToggle>)return "Checked 写回 ECS；Action 为项目事件名。使用独立子实体添加文字标签。";
     return "Value 范围 Minimum–Maximum，Step 必须大于 0；交互写回 ECS 并返回 Action。";
 }
-inline constexpr auto UiSchemas=[]<class... Ts>(std::tuple<Ts...>){
+inline constexpr auto UiSchemas=[]<class... Ts>(std::tuple<Ts...>*){
     return std::array{UiComponentSchema{UiDefinition<Ts>::Contract,UiDefinition<Ts>::StableName,UiDefinition<Ts>::Name,
         UiDefinition<Ts>::Fields,&UiDefinition<Ts>::Validate,
         [](const TyeEcsWriteApiV1& api,void* world,TyeEcsEntityV1 e){const Ts value{};
             return api.QueueSetComponent(world,UiDefinition<Ts>::Type,e,&value,sizeof(value));},ComponentHelp<Ts>()}...};
-}(AllUiComponentTypes{});
+}(static_cast<AllUiComponentTypes*>(nullptr));
 inline const UiComponentSchema* FindUiSchema(std::uint64_t type) noexcept {
     for(const auto& s:UiSchemas)if(s.Contract.TypeId==type)return &s;return nullptr;
 }
