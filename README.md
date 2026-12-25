@@ -1,3 +1,4 @@
+
 # TYE
 
 [文档目录](docs/README.md) · [内核设计与实践](docs/architecture/KernelDesign.md) · [快速构建](docs/getting-started/BUILDING.md) · [贡献指南](docs/CONTRIBUTING.md)
@@ -43,4 +44,4 @@ ctest --test-dir .build/kernel --output-on-failure
 
 GitHub Issues 用于报告缺陷和讨论功能。提交改动前请阅读[贡献指南](docs/CONTRIBUTING.md)，安全问题请遵循[安全政策](docs/SECURITY.md)。
 
-本项目采用 [MIT 许可证](LICENSE)。第三方代码、字体与素材适用各自随附的许可证和声明。
+本项目当前版本采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)。在此之前发布的版本继续适用其各自附带的许可证；第三方代码、字体与素材适用各自随附的许可证和声明。
